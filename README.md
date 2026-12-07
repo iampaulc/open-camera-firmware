@@ -285,7 +285,7 @@ open-camera-firmware.mjs   # Main CLI entry point (auto-detects Leica -> Lumix -
 lib/utils.mjs              # Shared crypto, entropy, and CLI helpers
 brands/
 ├── lumix.mjs              # Panasonic Lumix UPD (encMode=1/2/3 + Legacy M4/3)
-├── leica.mjs              # Leica Panasonic-OEM UPD (D-LUX, V-LUX, C-LUX)
+├── leica.mjs              # Leica Panasonic-OEM UPD (D-LUX, V-LUX, C-LUX) & .quf (XOR 0xFF UPD, e.g. Leica Q)
 ├── fujifilm.mjs           # Fujifilm .DAT (Type 4/5/6/7/8, XOR 0xFF, Method-4 LZSS, Type-6 ~sum, ASCII LENGTH=)
 └── nikon.mjs              # Nikon .bin (XOR + nkpack container)
 ```
