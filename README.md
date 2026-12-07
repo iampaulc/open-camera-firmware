@@ -4,7 +4,7 @@
 
 | Verified Cameras | Companion Repos | Decompiled C Functions | Brands & Formats Supported |
 | :---: | :---: | :---: | :---: |
-| **128** *(54 Fujifilm + 3 Leica + 48 Lumix + 23 Nikon)* | **125** *(54 Fujifilm + 3 Leica + 45 Lumix + 23 Nikon)* | **1,000,000+** *(Ghidra 12.2)* | Lumix/Leica `UPD` (`encMode=1/2/3`, Raw M4/3) · Fujifilm `.DAT` (Type 3/4/5/6/7/8 + `LENGTH=`) · Nikon `.bin` (XOR + `nkpack`) |
+| **134** *(54 Fujifilm + 4 Leica + 53 Lumix + 23 Nikon)* | **123** *(54 Fujifilm + 3 Leica + 43 Lumix + 23 Nikon)* | **1,000,000+** *(Ghidra 12.2)* | Lumix/Leica `UPD` (`encMode=1/2/3`, Raw M4/3) · Fujifilm `.DAT` (Type 3/4/5/6/7/8 + `LENGTH=`) · Nikon `.bin` (XOR + `nkpack`) |
 
 **Navigation:** [Panasonic Lumix (48)](#panasonic-lumix-43-cfw-full--6-read-only) · [Leica (3)](#leica-3-cfw-full) · [Fujifilm (52)](#fujifilm-26-cfw-full--19-read-only--7-plaintext-length) · [Nikon (23)](#nikon-23-cfw-full) · [Architecture](#modular-architecture) · [Quick Start](#quick-start) · [Crypto Specs](#how-panasonic-upd-mode-2-works)
 
