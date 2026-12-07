@@ -330,7 +330,9 @@ export function computeType6Sums(datBuf) {
     ['segment-b', TYPE6_INNER + 92, innerWord(21), innerWord(22), false],
   ];
 
-  return regions.map(([name, storedAt, offset, size, decoded]) => {
+  return regions
+    .filter(([, , offset, size]) => offset !== 0xffffffff && size !== 0xffffffff)
+    .map(([name, storedAt, offset, size, decoded]) => {
     const start = TYPE6_IMAGE + offset;
     if (start + size > datBuf.length) {
       throw new Error(`Region "${name}" (0x${start.toString(16)} + 0x${size.toString(16)}) exceeds file size.`);

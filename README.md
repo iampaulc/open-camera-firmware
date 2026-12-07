@@ -187,6 +187,7 @@ If you own an `encMode=3` camera (or donor board) and can pull a raw **SPI NOR f
 | **X-T10** | EXR Processor II | `FWUP0007.DAT` (v1.49) | Type 4 | 2 (ARM32 (32-bit)) | XOR 0xFF + Method-4 | [fujifilm-x-t10-firmware-tools](https://github.com/iampaulc/fujifilm-x-t10-firmware-tools) |
 | **X-T2** | X-Processor Pro | `FWUP0010.DAT` (v4.65) | Type 4 | 2 (ARM32 (32-bit)) | XOR 0xFF + Method-4 | [fujifilm-x-t2-firmware-tools](https://github.com/iampaulc/fujifilm-x-t2-firmware-tools) |
 | **X-T20** | X-Processor Pro | `FWUP0013.DAT` (v2.17) | Type 4 | 2 (ARM32 (32-bit)) | XOR 0xFF + Method-4 | [fujifilm-x-t20-firmware-tools](https://github.com/iampaulc/fujifilm-x-t20-firmware-tools) |
+| **X-H1** | X-Processor Pro | `FWUP0015.DAT` (v2.15) | Type 6 | 2 (ARM32 (32-bit)) | XOR 0xFF + Method-4 + Type-6 sums | [fujifilm-x-h1-firmware-tools](https://github.com/iampaulc/fujifilm-x-h1-firmware-tools) |
 | **X10** | EXR Processor | `FPUPDATE.DAT` (v2.01) | Type 4 | 2 (ARM32 (32-bit)) | XOR 0xFF + Method-4 | [fujifilm-x10-firmware-tools](https://github.com/iampaulc/fujifilm-x10-firmware-tools) |
 | **X100F** | X-Processor Pro | `FPUPDATE.DAT` (v2.18) | Type 4 | 2 (ARM32 (32-bit)) | XOR 0xFF + Method-4 | [fujifilm-x100f-firmware-tools](https://github.com/iampaulc/fujifilm-x100f-firmware-tools) |
 | **X100S** | EXR Processor II | `FPUPDATE.DAT` (v1.33) | Type 4 | 2 (ARM32 (32-bit)) | XOR 0xFF + Method-4 | [fujifilm-x100s-firmware-tools](https://github.com/iampaulc/fujifilm-x100s-firmware-tools) |
