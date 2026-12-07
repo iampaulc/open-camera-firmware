@@ -3,9 +3,9 @@
 **Modular, zero-dependency reverse-engineering & modding toolkit for Panasonic Lumix, Leica (Venus Engine `UPD` / `.quf`), Fujifilm (`.DAT`), and Nikon (`.bin` XOR/`nkpack`) camera firmwares.**
 
 <!-- AUTO:STATS:START -->
-| Verified Cameras | Companion Repos | Decompiled C Functions | Brands & Formats Supported |
-| :---: | :---: | :---: | :---: |
-| **135** *(53 Lumix + 4 Leica + 55 Fujifilm + 23 Nikon)* | **135** *(53 Lumix + 4 Leica + 55 Fujifilm + 23 Nikon)* | **1,000,000+** *(Ghidra 12.2)* | Lumix/Leica `UPD` (`encMode=1/2/3`, Raw M4/3) · Fujifilm `.DAT` (Type 3/4/5/6/7/8 + `LENGTH=`) · Nikon `.bin` (XOR + `nkpack`) |
+| Verified Cameras | Support Breakdown | Companion Repos | Decompiled C Functions | Brands & Formats Supported |
+| :---: | :---: | :---: | :---: | :---: |
+| **135** *(53 Lumix + 4 Leica + 55 Fujifilm + 23 Nikon)* | **98 CFW-FULL** · **30 Read-Only** · **7 Plaintext** | **135** *(53 Lumix + 4 Leica + 55 Fujifilm + 23 Nikon)* | **1,000,000+** *(Ghidra 12.2)* | Lumix/Leica `UPD` (`encMode=1/2/3`, Raw M4/3) · Fujifilm `.DAT` (Type 3/4/5/6/7/8 + `LENGTH=`) · Nikon `.bin` (XOR + `nkpack`) |
 
 **Navigation:** [Panasonic Lumix (53)](./SUPPORTED_CAMERAS.md#panasonic-lumix) · [Leica (4)](./SUPPORTED_CAMERAS.md#leica) · [Fujifilm (55)](./SUPPORTED_CAMERAS.md#fujifilm) · [Nikon (23)](./SUPPORTED_CAMERAS.md#nikon) · [Full Matrix](./SUPPORTED_CAMERAS.md) · [Architecture](#modular-architecture) · [Quick Start](#quick-start) · [Crypto Specs](#how-panasonic-upd-mode-2-works)
 <!-- AUTO:STATS:END -->

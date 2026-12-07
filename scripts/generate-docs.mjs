@@ -394,15 +394,21 @@ function renderStatsBlock(data, stats) {
   const { byBrand, totalModels, totalRepos } = stats;
   const modelsBreak = formatBrandBreakdown(byBrand, 'total');
   const reposBreak = formatBrandBreakdown(byBrand, 'repos');
+  const totalCfwFull = BRAND_ORDER.reduce((a, b) => a + byBrand[b].cfwFull, 0);
+  const totalReadOnly = BRAND_ORDER.reduce((a, b) => a + byBrand[b].readOnly, 0);
+  const totalPlaintext = BRAND_ORDER.reduce((a, b) => a + byBrand[b].plaintext, 0);
+
+  const supportParts = [`**${totalCfwFull} CFW-FULL**`, `**${totalReadOnly} Read-Only**`];
+  if (totalPlaintext > 0) supportParts.push(`**${totalPlaintext} Plaintext**`);
 
   const navLinks = BRAND_ORDER.map(
     (b) => `[${BRAND_META[b].title} (${byBrand[b].total})](./SUPPORTED_CAMERAS.md#${BRAND_META[b].anchor})`
   ).join(' · ');
 
   return [
-    '| Verified Cameras | Companion Repos | Decompiled C Functions | Brands & Formats Supported |',
-    '| :---: | :---: | :---: | :---: |',
-    `| **${totalModels}** *(${modelsBreak})* | **${totalRepos}** *(${reposBreak})* | **${data.ghidraFunctionsSummary}** *(Ghidra 12.2)* | Lumix/Leica \`UPD\` (\`encMode=1/2/3\`, Raw M4/3) · Fujifilm \`.DAT\` (Type 3/4/5/6/7/8 + \`LENGTH=\`) · Nikon \`.bin\` (XOR + \`nkpack\`) |`,
+    '| Verified Cameras | Support Breakdown | Companion Repos | Decompiled C Functions | Brands & Formats Supported |',
+    '| :---: | :---: | :---: | :---: | :---: |',
+    `| **${totalModels}** *(${modelsBreak})* | ${supportParts.join(' · ')} | **${totalRepos}** *(${reposBreak})* | **${data.ghidraFunctionsSummary}** *(Ghidra 12.2)* | Lumix/Leica \`UPD\` (\`encMode=1/2/3\`, Raw M4/3) · Fujifilm \`.DAT\` (Type 3/4/5/6/7/8 + \`LENGTH=\`) · Nikon \`.bin\` (XOR + \`nkpack\`) |`,
     '',
     `**Navigation:** ${navLinks} · [Full Matrix](./SUPPORTED_CAMERAS.md) · [Architecture](#modular-architecture) · [Quick Start](#quick-start) · [Crypto Specs](#how-panasonic-upd-mode-2-works)`,
   ].join('\n');
