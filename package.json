@@ -11,6 +11,10 @@
   "engines": {
     "node": ">=18.0.0"
   },
+  "scripts": {
+    "docs": "node scripts/generate-docs.mjs",
+    "docs:check": "node scripts/generate-docs.mjs --check"
+  },
   "keywords": [
     "panasonic",
     "lumix",

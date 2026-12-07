@@ -1,0 +1,1819 @@
+{
+  "schemaVersion": 1,
+  "githubOwner": "iampaulc",
+  "ghidraFunctionsSummary": "1,000,000+",
+  "models": [
+    {
+      "id": "lumix-dmc-gh2",
+      "brand": "lumix",
+      "group": "m43",
+      "model": "DMC-GH2",
+      "note": "M4/3 `encMode=2`",
+      "soc": "Venus Engine FHD (MN103S)",
+      "firmware": [
+        "GH2__V11.bin",
+        "GH2__V12.bin"
+      ],
+      "partitions": 2,
+      "vma": "0x40000000",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit (AES-128-CBC)",
+      "repo": "lumix-gh2-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-gf2",
+      "brand": "lumix",
+      "group": "m43",
+      "model": "DMC-GF2",
+      "note": "M4/3 `encMode=2`",
+      "soc": "Venus Engine FHD (MN103S)",
+      "firmware": [
+        "GF2__V11.bin"
+      ],
+      "partitions": 2,
+      "vma": "0x40000000",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit (AES-128-CBC)",
+      "repo": "lumix-gf2-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-gf3",
+      "brand": "lumix",
+      "group": "m43",
+      "model": "DMC-GF3",
+      "note": "M4/3 `encMode=2`",
+      "soc": "Venus Engine FHD (MN103S)",
+      "firmware": [
+        "GF3__V12.bin"
+      ],
+      "partitions": 2,
+      "vma": "0x40000000",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit (AES-128-CBC)",
+      "repo": "lumix-gf3-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-g3",
+      "brand": "lumix",
+      "group": "m43",
+      "model": "DMC-G3",
+      "note": "M4/3 `encMode=2`",
+      "soc": "Venus Engine FHD (MN103S)",
+      "firmware": [
+        "G3___V12.bin"
+      ],
+      "partitions": 2,
+      "vma": "0x40000000",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit (AES-128-CBC)",
+      "repo": "lumix-g3-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-gx1",
+      "brand": "lumix",
+      "group": "m43",
+      "model": "DMC-GX1",
+      "note": "M4/3 `encMode=2`",
+      "soc": "Venus Engine FHD (MN103S)",
+      "firmware": [
+        "GX1__V11.bin"
+      ],
+      "partitions": 2,
+      "vma": "0x40000000",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit (AES-128-CBC)",
+      "repo": "lumix-gx1-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-g1",
+      "brand": "lumix",
+      "group": "m43",
+      "model": "DMC-G1",
+      "note": "M4/3 Raw Plaintext",
+      "soc": "Venus Engine HD (MN103S)",
+      "firmware": [
+        "G1___150.bin"
+      ],
+      "partitions": 1,
+      "vma": "0x40000000",
+      "support": "CFW-FULL",
+      "verification": "Plaintext (34-byte framed)",
+      "repo": "lumix-g1-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-g2",
+      "brand": "lumix",
+      "group": "m43",
+      "model": "DMC-G2",
+      "note": "M4/3 Raw Plaintext",
+      "soc": "Venus Engine HD II (MN103S)",
+      "firmware": [
+        "G2___V11.bin"
+      ],
+      "partitions": 1,
+      "vma": "0x40000000",
+      "support": "CFW-FULL",
+      "verification": "Plaintext (34-byte framed)",
+      "repo": "lumix-g2-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-gf1",
+      "brand": "lumix",
+      "group": "m43",
+      "model": "DMC-GF1",
+      "note": "M4/3 Raw Plaintext",
+      "soc": "Venus Engine HD (MN103S)",
+      "firmware": [
+        "GF1__122.bin"
+      ],
+      "partitions": 1,
+      "vma": "0x40000000",
+      "support": "CFW-FULL",
+      "verification": "Plaintext (34-byte framed)",
+      "repo": "lumix-gf1-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-gh1",
+      "brand": "lumix",
+      "group": "m43",
+      "model": "DMC-GH1",
+      "note": "M4/3 Raw Plaintext",
+      "soc": "Venus Engine HD (MN103S)",
+      "firmware": [
+        "GH1__132.bin"
+      ],
+      "partitions": 1,
+      "vma": "0x40000000",
+      "support": "CFW-FULL",
+      "verification": "Plaintext (34-byte framed)",
+      "repo": "lumix-gh1-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-tz6",
+      "brand": "lumix",
+      "group": "tz",
+      "model": "DMC-TZ6 / DMC-ZS1",
+      "soc": "Venus Engine IV (MN103S)",
+      "firmware": [
+        "TZ6__120.bin",
+        "TZ6__130.bin"
+      ],
+      "partitions": 10,
+      "vma": "0x77900000",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit + Real Hardware Flash",
+      "repo": "lumix-tz6-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-tz7",
+      "brand": "lumix",
+      "group": "tz",
+      "model": "DMC-TZ7 / DMC-ZS3",
+      "soc": "Venus Engine HD (MN103S)",
+      "firmware": [
+        "TZ7__130.bin"
+      ],
+      "partitions": 13,
+      "vma": "0x77900000",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "lumix-tz7-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-tz8",
+      "brand": "lumix",
+      "group": "tz",
+      "model": "DMC-TZ8 / DMC-ZS5",
+      "soc": "Venus Engine HD II (MN103S)",
+      "firmware": [
+        "TZ8__V11.bin"
+      ],
+      "partitions": 15,
+      "vma": "0x77900000",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "lumix-tz8-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-tz10",
+      "brand": "lumix",
+      "group": "tz",
+      "model": "DMC-TZ10 / DMC-ZS7",
+      "soc": "Venus Engine HD II (MN103S)",
+      "firmware": [
+        "TZ10_V12.bin"
+      ],
+      "partitions": 16,
+      "vma": "0x77880000",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "lumix-tz10-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-tz20",
+      "brand": "lumix",
+      "group": "tz",
+      "model": "DMC-TZ20 / DMC-ZS10",
+      "soc": "Venus Engine FHD (MN103S)",
+      "firmware": [
+        "TZ20_V12.bin"
+      ],
+      "partitions": 17,
+      "vma": "0x7b600000",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "lumix-tz20-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-tz9",
+      "brand": "lumix",
+      "group": "tz",
+      "model": "DMC-TZ9 / DMC-ZS6",
+      "soc": "Venus Engine HD II (MN103S)",
+      "firmware": [
+        "TZ9__V11.bin"
+      ],
+      "partitions": 13,
+      "vma": "0x77900000",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "lumix-tz9-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-tz65",
+      "brand": "lumix",
+      "group": "tz",
+      "model": "DMC-TZ65",
+      "soc": "Venus Engine IV (MN103S)",
+      "firmware": [
+        "TZ65_110.bin"
+      ],
+      "partitions": 9,
+      "vma": "0x77900000",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "lumix-tz65-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-lx3",
+      "brand": "lumix",
+      "group": "enthusiast",
+      "model": "DMC-LX3",
+      "soc": "Venus Engine IV (MN103S)",
+      "firmware": [
+        "LX3__220.bin"
+      ],
+      "partitions": 8,
+      "vma": "0x77be0000",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "lumix-lx3-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-lx5",
+      "brand": "lumix",
+      "group": "enthusiast",
+      "model": "DMC-LX5",
+      "soc": "Venus Engine FHD (MN103S)",
+      "firmware": [
+        "LX5__V20.bin"
+      ],
+      "partitions": 15,
+      "vma": "0x77880000",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "lumix-lx5-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-fz45",
+      "brand": "lumix",
+      "group": "enthusiast",
+      "model": "DMC-FZ45 / DMC-FZ40",
+      "soc": "Venus Engine HD II (MN103S)",
+      "firmware": [
+        "FZ45_V11.bin"
+      ],
+      "partitions": 15,
+      "vma": "0x77880000",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "lumix-fz45-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-fz100",
+      "brand": "lumix",
+      "group": "enthusiast",
+      "model": "DMC-FZ100",
+      "soc": "Venus Engine FHD (MN103S)",
+      "firmware": [
+        "FZ100V13.bin"
+      ],
+      "partitions": 15,
+      "vma": "0x7b800000",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "lumix-fz100-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-ft1",
+      "brand": "lumix",
+      "group": "rugged",
+      "model": "DMC-FT1 / DMC-TS1",
+      "soc": "Venus Engine HD (MN103S)",
+      "firmware": [
+        "FT1__120.bin"
+      ],
+      "partitions": 13,
+      "vma": "0x77900000",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "lumix-ft1-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-ft2",
+      "brand": "lumix",
+      "group": "rugged",
+      "model": "DMC-FT2 / DMC-TS2",
+      "soc": "Venus Engine HD II (MN103S)",
+      "firmware": [
+        "FT2__V11.bin"
+      ],
+      "partitions": 15,
+      "vma": "0x77880000",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "lumix-ft2-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-ft3",
+      "brand": "lumix",
+      "group": "rugged",
+      "model": "DMC-FT3 / DMC-TS3",
+      "soc": "Venus Engine FHD (MN103S)",
+      "firmware": [
+        "FT3__V12.bin"
+      ],
+      "partitions": 17,
+      "vma": "0x7b700000",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "lumix-ft3-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-fs7",
+      "brand": "lumix",
+      "group": "compact",
+      "model": "DMC-FS7",
+      "soc": "Venus Engine IV (MN103S)",
+      "firmware": [
+        "FS7__110.bin"
+      ],
+      "partitions": 11,
+      "vma": "0x55be0000",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "lumix-fs7-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-fs15",
+      "brand": "lumix",
+      "group": "compact",
+      "model": "DMC-FS15",
+      "soc": "Venus Engine IV (MN103S)",
+      "firmware": [
+        "FS15_130.bin"
+      ],
+      "partitions": 11,
+      "vma": "0x75be0000",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "lumix-fs15-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-fs25",
+      "brand": "lumix",
+      "group": "compact",
+      "model": "DMC-FS25",
+      "soc": "Venus Engine IV (MN103S)",
+      "firmware": [
+        "FS25_110.bin"
+      ],
+      "partitions": 11,
+      "vma": "0x75be0000",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "lumix-fs25-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-fx40",
+      "brand": "lumix",
+      "group": "compact",
+      "model": "DMC-FX40 / DMC-FX48",
+      "soc": "Venus Engine V (MN103S)",
+      "firmware": [
+        "FX40_110.bin"
+      ],
+      "partitions": 13,
+      "vma": "0x77900000",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "lumix-fx40-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-fx550",
+      "brand": "lumix",
+      "group": "compact",
+      "model": "DMC-FX550 / DMC-FX580",
+      "soc": "Venus Engine V (MN103S)",
+      "firmware": [
+        "FX550110.bin"
+      ],
+      "partitions": 13,
+      "vma": "0x77900000",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "lumix-fx550-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-zx3",
+      "brand": "lumix",
+      "group": "compact",
+      "model": "DMC-ZX3 / DMC-ZR3",
+      "soc": "Venus Engine HD II (MN103S)",
+      "firmware": [
+        "ZX3__V11.bin"
+      ],
+      "partitions": 15,
+      "vma": "0x77880000",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "lumix-zx3-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-fh22",
+      "brand": "lumix",
+      "group": "compact",
+      "model": "DMC-FH22 / DMC-FS33",
+      "soc": "Venus Engine IV (MN103S)",
+      "firmware": [
+        "FH22_V12.bin"
+      ],
+      "partitions": 12,
+      "vma": "0x77900000",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "lumix-fh22-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-fp1",
+      "brand": "lumix",
+      "group": "compact",
+      "model": "DMC-FP1",
+      "soc": "Venus Engine IV (MN103S)",
+      "firmware": [
+        "FP1__V11.bin"
+      ],
+      "partitions": 12,
+      "vma": "0x77900000",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "lumix-fp1-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-fp2",
+      "brand": "lumix",
+      "group": "compact",
+      "model": "DMC-FP2",
+      "soc": "Venus Engine IV (MN103S)",
+      "firmware": [
+        "FP2__V11.bin"
+      ],
+      "partitions": 12,
+      "vma": "0x77900000",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "lumix-fp2-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-fp3",
+      "brand": "lumix",
+      "group": "compact",
+      "model": "DMC-FP3",
+      "soc": "Venus Engine IV (MN103S)",
+      "firmware": [
+        "FP3__V13.bin"
+      ],
+      "partitions": 12,
+      "vma": "0x77900000",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "lumix-fp3-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-fs4",
+      "brand": "lumix",
+      "group": "compact",
+      "model": "DMC-FS4",
+      "soc": "Venus Engine IV (MN103S)",
+      "firmware": [
+        "FS4__110.bin"
+      ],
+      "partitions": 11,
+      "vma": "0x75be0000",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "lumix-fs4-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-fs6",
+      "brand": "lumix",
+      "group": "compact",
+      "model": "DMC-FS6",
+      "soc": "Venus Engine IV (MN103S)",
+      "firmware": [
+        "FS6__110.bin"
+      ],
+      "partitions": 11,
+      "vma": "0x75be0000",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "lumix-fs6-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-fs42",
+      "brand": "lumix",
+      "group": "compact",
+      "model": "DMC-FS42",
+      "soc": "Venus Engine IV (MN103S)",
+      "firmware": [
+        "FS42_110.bin"
+      ],
+      "partitions": 11,
+      "vma": "0x75be0000",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "lumix-fs42-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-fs62",
+      "brand": "lumix",
+      "group": "compact",
+      "model": "DMC-FS62",
+      "soc": "Venus Engine IV (MN103S)",
+      "firmware": [
+        "FS62_110.bin"
+      ],
+      "partitions": 11,
+      "vma": "0x75be0000",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "lumix-fs62-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-fx70",
+      "brand": "lumix",
+      "group": "compact",
+      "model": "DMC-FX70",
+      "soc": "Venus Engine HD II (MN103S)",
+      "firmware": [
+        "FX70_V11.bin"
+      ],
+      "partitions": 15,
+      "vma": "0x77880000",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "lumix-fx70-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-fx75",
+      "brand": "lumix",
+      "group": "compact",
+      "model": "DMC-FX75",
+      "soc": "Venus Engine HD II (MN103S)",
+      "firmware": [
+        "FX75_V11.bin"
+      ],
+      "partitions": 14,
+      "vma": "0x77880000",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "lumix-fx75-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-fx90",
+      "brand": "lumix",
+      "group": "compact",
+      "model": "DMC-FX90",
+      "soc": "Venus Engine FHD (MN103S)",
+      "firmware": [
+        "FX90_V20.bin"
+      ],
+      "partitions": 20,
+      "vma": "0x7b400000",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "lumix-fx90-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-fx700",
+      "brand": "lumix",
+      "group": "compact",
+      "model": "DMC-FX700",
+      "soc": "Venus Engine FHD (MN103S)",
+      "firmware": [
+        "FX700V11.bin"
+      ],
+      "partitions": 15,
+      "vma": "0x77880000",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "lumix-fx700-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-ls85",
+      "brand": "lumix",
+      "group": "compact",
+      "model": "DMC-LS85",
+      "soc": "Venus Engine IV (MN103S)",
+      "firmware": [
+        "LS85_110.bin"
+      ],
+      "partitions": 11,
+      "vma": "0x75be0000",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "lumix-ls85-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-s1",
+      "brand": "lumix",
+      "group": "compact",
+      "model": "DMC-S1 / DMC-S3",
+      "soc": "Venus Engine VI (MN103S)",
+      "firmware": [
+        "S1___V11.bin"
+      ],
+      "partitions": 12,
+      "vma": "0x77900000",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "lumix-s1-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-gm1",
+      "brand": "lumix",
+      "group": "encmode3",
+      "model": "DMC-GM1",
+      "firmware": [
+        "GM1__V11.bin"
+      ],
+      "partitions": "6 partitions (decrypted via `keys.json`)",
+      "support": "READ-ONLY",
+      "verification": "Read-only (`info`/`unpack`, 6/6 SHA-256 verified — NO CFW)",
+      "repo": "lumix-gm1-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-gm5",
+      "brand": "lumix",
+      "group": "encmode3",
+      "model": "DMC-GM5",
+      "firmware": [
+        "GM5__V11.bin"
+      ],
+      "partitions": "8 partitions (decrypted via `keys.json`)",
+      "support": "READ-ONLY",
+      "verification": "Read-only (`info`/`unpack`, 8/8 SHA-256 verified — NO CFW)",
+      "repo": "lumix-gm5-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-gx80",
+      "brand": "lumix",
+      "group": "encmode3",
+      "model": "DMC-GX80 / DMC-GX85 / DMC-GX7MK2",
+      "note": "ARMv7",
+      "firmware": [
+        "GX80_V13.bin"
+      ],
+      "partitions": "25 (4 plain/sparse, 21 encrypted)",
+      "support": "READ-ONLY",
+      "verification": "Read-only (`info`/`unpack`, 21/21 SHA-256 verified with `--key` — NO CFW)",
+      "repo": "lumix-gx80-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-gx7",
+      "brand": "lumix",
+      "group": "encmode3",
+      "model": "DMC-GX7",
+      "firmware": [
+        "GX7__V13.bin"
+      ],
+      "partitions": "6 (0 plain/sparse, 6 encrypted)",
+      "support": "READ-ONLY",
+      "verification": "Partial (Read-only `info`/`unpack` — NO CFW)",
+      "repo": "lumix-gx7-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-gx8",
+      "brand": "lumix",
+      "group": "encmode3",
+      "model": "DMC-GX8",
+      "firmware": [
+        "GX8__V22.bin"
+      ],
+      "partitions": "23 (5 plain/sparse, 18 encrypted)",
+      "support": "READ-ONLY",
+      "verification": "Partial (Read-only `info`/`unpack` — NO CFW)",
+      "repo": "lumix-gx8-firmware-tools"
+    },
+    {
+      "id": "lumix-dc-gx9",
+      "brand": "lumix",
+      "group": "encmode3",
+      "model": "DC-GX9",
+      "firmware": [
+        "GX9__V15.bin"
+      ],
+      "partitions": "36 (9 plain/sparse, 27 encrypted)",
+      "support": "READ-ONLY",
+      "verification": "Partial (Read-only `info`/`unpack` — NO CFW)",
+      "repo": "lumix-gx9-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-tz40",
+      "brand": "lumix",
+      "group": "encmode3",
+      "model": "DMC-TZ40 / DMC-ZS30",
+      "firmware": [
+        "TZ40_V13.bin"
+      ],
+      "partitions": "27 (7 plain/sparse, 20 encrypted)",
+      "support": "READ-ONLY",
+      "verification": "Partial (Read-only `info`/`unpack` — NO CFW)",
+      "repo": "lumix-tz40-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-lf1",
+      "brand": "lumix",
+      "group": "encmode3",
+      "model": "DMC-LF1",
+      "firmware": [
+        "LF1__V12.bin"
+      ],
+      "partitions": "24 (8 plain/sparse, 16 encrypted)",
+      "support": "READ-ONLY",
+      "verification": "Partial (Read-only `info`/`unpack` — NO CFW)",
+      "repo": null
+    },
+    {
+      "id": "lumix-dmc-zs60",
+      "brand": "lumix",
+      "group": "encmode3",
+      "model": "DMC-ZS60 / DMC-TZ80 / TZ81 / TZ82",
+      "firmware": [
+        "ZS60_V12.bin"
+      ],
+      "partitions": "22 (4 plain/sparse, 18 encrypted)",
+      "support": "READ-ONLY",
+      "verification": "Partial (Read-only `info`/`unpack` — NO CFW)",
+      "repo": null
+    },
+    {
+      "id": "lumix-dmc-sz9",
+      "brand": "lumix",
+      "group": "encmode3",
+      "model": "DMC-SZ9",
+      "firmware": [
+        "SZ9__V13.bin"
+      ],
+      "partitions": "26 (5 plain/sparse, 21 encrypted)",
+      "support": "READ-ONLY",
+      "verification": "Partial (Read-only `info`/`unpack` — NO CFW)",
+      "repo": null
+    },
+    {
+      "id": "leica-d-lux-4",
+      "brand": "leica",
+      "group": "oem-upd",
+      "model": "Leica D-Lux 4",
+      "note": "LX3",
+      "soc": "Venus Engine IV (MN103S)",
+      "firmware": [
+        "DLX4_220.bin"
+      ],
+      "partitions": 8,
+      "vma": "0x77be0000",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "lumix-dlux4-firmware-tools"
+    },
+    {
+      "id": "leica-d-lux-5",
+      "brand": "leica",
+      "group": "oem-upd",
+      "model": "Leica D-Lux 5",
+      "note": "LX5",
+      "soc": "Venus Engine FHD (MN103S)",
+      "firmware": [
+        "DL5__V20.bin"
+      ],
+      "partitions": 15,
+      "vma": "0x77880000",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "lumix-dlux5-firmware-tools"
+    },
+    {
+      "id": "leica-v-lux-20",
+      "brand": "leica",
+      "group": "oem-upd",
+      "model": "Leica V-Lux 20",
+      "note": "TZ10",
+      "soc": "Venus Engine HD II (MN103S)",
+      "firmware": [
+        "VL20_V20.bin"
+      ],
+      "partitions": 16,
+      "vma": "0x77880000",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "lumix-vlux20-firmware-tools"
+    },
+    {
+      "id": "leica-q",
+      "brand": "leica",
+      "group": "quf",
+      "model": "Leica Q (Typ 116)",
+      "note": "CAYMN",
+      "soc": "Maestro II (Panasonic-OEM `.quf`)",
+      "firmware": [
+        "Q116_31_.quf"
+      ],
+      "partitions": "22 (2 plain, 20 encrypted)",
+      "vma": null,
+      "support": "READ-ONLY",
+      "verification": "Partial (Read-only `info`/`unpack` — NO CFW)",
+      "repo": "leica-q-firmware-tools"
+    },
+    {
+      "id": "fujifilm-finepix-real-3d-w3",
+      "brand": "fujifilm",
+      "group": "cfw-full",
+      "model": "FinePix REAL 3D W3",
+      "soc": "FinePix",
+      "firmware": "FPUPDATE.DAT (v1.21)",
+      "container": "Type 3",
+      "streams": "1 (ARM32 (32-bit))",
+      "support": "CFW-FULL",
+      "verification": "XOR 0xFF (Raw)",
+      "repo": "fujifilm-real-3d-w3-firmware-tools"
+    },
+    {
+      "id": "fujifilm-gfx-50r",
+      "brand": "fujifilm",
+      "group": "cfw-full",
+      "model": "GFX 50R",
+      "soc": "GFX/Other",
+      "firmware": "GXUP0002.DAT (v3.17)",
+      "container": "Type 4",
+      "streams": "2 (ARM32 (32-bit))",
+      "support": "CFW-FULL",
+      "verification": "XOR 0xFF + Method-4",
+      "repo": "fujifilm-gfx-50r-firmware-tools"
+    },
+    {
+      "id": "fujifilm-gfx-50s",
+      "brand": "fujifilm",
+      "group": "cfw-full",
+      "model": "GFX 50S",
+      "soc": "GFX/Other",
+      "firmware": "GXUP0001.DAT (v4.82)",
+      "container": "Type 4",
+      "streams": "2 (ARM32 (32-bit))",
+      "support": "CFW-FULL",
+      "verification": "XOR 0xFF + Method-4",
+      "repo": "fujifilm-gfx-50s-firmware-tools"
+    },
+    {
+      "id": "fujifilm-x-a1",
+      "brand": "fujifilm",
+      "group": "cfw-full",
+      "model": "X-A1",
+      "soc": "other",
+      "firmware": "FWUP0003.DAT (v1.80)",
+      "container": "Type 4",
+      "streams": "2 (ARM32 (32-bit))",
+      "support": "CFW-FULL",
+      "verification": "XOR 0xFF + Method-4",
+      "repo": "fujifilm-x-a1-firmware-tools"
+    },
+    {
+      "id": "fujifilm-x-a2",
+      "brand": "fujifilm",
+      "group": "cfw-full",
+      "model": "X-A2",
+      "soc": "other",
+      "firmware": "FWUP0006.DAT (v1.48)",
+      "container": "Type 4",
+      "streams": "2 (ARM32 (32-bit))",
+      "support": "CFW-FULL",
+      "verification": "XOR 0xFF + Method-4",
+      "repo": "fujifilm-x-a2-firmware-tools"
+    },
+    {
+      "id": "fujifilm-x-e1",
+      "brand": "fujifilm",
+      "group": "cfw-full",
+      "model": "X-E1",
+      "soc": "EXR Processor Pro",
+      "firmware": "FWUP0001.DAT (v2.113)",
+      "container": "Type 4",
+      "streams": "2 (ARM32 (32-bit))",
+      "support": "CFW-FULL",
+      "verification": "XOR 0xFF + Method-4",
+      "repo": "fujifilm-x-e1-firmware-tools"
+    },
+    {
+      "id": "fujifilm-x-e2",
+      "brand": "fujifilm",
+      "group": "cfw-full",
+      "model": "X-E2",
+      "soc": "EXR Processor II",
+      "firmware": "FWUP0004.DAT (v4.17)",
+      "container": "Type 4",
+      "streams": "2 (ARM32 (32-bit))",
+      "support": "CFW-FULL",
+      "verification": "XOR 0xFF + Method-4",
+      "repo": "fujifilm-x-e2-firmware-tools"
+    },
+    {
+      "id": "fujifilm-x-e2s",
+      "brand": "fujifilm",
+      "group": "cfw-full",
+      "model": "X-E2S",
+      "soc": "EXR Processor II",
+      "firmware": "FWUP0009.DAT (v1.17)",
+      "container": "Type 4",
+      "streams": "2 (ARM32 (32-bit))",
+      "support": "CFW-FULL",
+      "verification": "XOR 0xFF + Method-4",
+      "repo": "fujifilm-x-e2s-firmware-tools"
+    },
+    {
+      "id": "fujifilm-x-e3",
+      "brand": "fujifilm",
+      "group": "cfw-full",
+      "model": "X-E3",
+      "soc": "X-Processor Pro",
+      "firmware": "FWUP0014.DAT (v1.50)",
+      "container": "Type 5",
+      "streams": "4 (ARM32 (32-bit))",
+      "support": "CFW-FULL",
+      "verification": "XOR 0xFF + Method-4",
+      "repo": "fujifilm-x-e3-firmware-tools"
+    },
+    {
+      "id": "fujifilm-x-m1",
+      "brand": "fujifilm",
+      "group": "cfw-full",
+      "model": "X-M1",
+      "soc": "EXR Processor II",
+      "firmware": "FWUP0002.DAT (v1.80)",
+      "container": "Type 4",
+      "streams": "2 (ARM32 (32-bit))",
+      "support": "CFW-FULL",
+      "verification": "XOR 0xFF + Method-4",
+      "repo": "fujifilm-x-m1-firmware-tools"
+    },
+    {
+      "id": "fujifilm-x-pro1",
+      "brand": "fujifilm",
+      "group": "cfw-full",
+      "model": "X-Pro1",
+      "soc": "EXR Processor Pro",
+      "firmware": "FPUPDATE.DAT (v3.130)",
+      "container": "Type 4",
+      "streams": "2 (ARM32 (32-bit))",
+      "support": "CFW-FULL",
+      "verification": "XOR 0xFF + Method-4",
+      "repo": "fujifilm-x-pro1-firmware-tools"
+    },
+    {
+      "id": "fujifilm-x-pro2",
+      "brand": "fujifilm",
+      "group": "cfw-full",
+      "model": "X-Pro2",
+      "soc": "X-Processor Pro",
+      "firmware": "FWUP0008.DAT (v5.17)",
+      "container": "Type 4",
+      "streams": "2 (ARM32 (32-bit))",
+      "support": "CFW-FULL",
+      "verification": "XOR 0xFF + Method-4",
+      "repo": "fujifilm-x-pro2-firmware-tools"
+    },
+    {
+      "id": "fujifilm-x-s1",
+      "brand": "fujifilm",
+      "group": "cfw-full",
+      "model": "X-S1",
+      "soc": "EXR Processor",
+      "firmware": "FPUPDATE.DAT (v1.02)",
+      "container": "Type 4",
+      "streams": "2 (ARM32 (32-bit))",
+      "support": "CFW-FULL",
+      "verification": "XOR 0xFF + Method-4",
+      "repo": "fujifilm-x-s1-firmware-tools"
+    },
+    {
+      "id": "fujifilm-x-t1",
+      "brand": "fujifilm",
+      "group": "cfw-full",
+      "model": "X-T1",
+      "soc": "EXR Processor II",
+      "firmware": "FWUP0005.DAT (v5.82)",
+      "container": "Type 4",
+      "streams": "2 (ARM32 (32-bit))",
+      "support": "CFW-FULL",
+      "verification": "XOR 0xFF + Method-4",
+      "repo": "fujifilm-x-t1-firmware-tools"
+    },
+    {
+      "id": "fujifilm-x-t10",
+      "brand": "fujifilm",
+      "group": "cfw-full",
+      "model": "X-T10",
+      "soc": "EXR Processor II",
+      "firmware": "FWUP0007.DAT (v1.49)",
+      "container": "Type 4",
+      "streams": "2 (ARM32 (32-bit))",
+      "support": "CFW-FULL",
+      "verification": "XOR 0xFF + Method-4",
+      "repo": "fujifilm-x-t10-firmware-tools"
+    },
+    {
+      "id": "fujifilm-x-t2",
+      "brand": "fujifilm",
+      "group": "cfw-full",
+      "model": "X-T2",
+      "soc": "X-Processor Pro",
+      "firmware": "FWUP0010.DAT (v4.65)",
+      "container": "Type 4",
+      "streams": "2 (ARM32 (32-bit))",
+      "support": "CFW-FULL",
+      "verification": "XOR 0xFF + Method-4",
+      "repo": "fujifilm-x-t2-firmware-tools"
+    },
+    {
+      "id": "fujifilm-x-t20",
+      "brand": "fujifilm",
+      "group": "cfw-full",
+      "model": "X-T20",
+      "soc": "X-Processor Pro",
+      "firmware": "FWUP0013.DAT (v2.17)",
+      "container": "Type 4",
+      "streams": "2 (ARM32 (32-bit))",
+      "support": "CFW-FULL",
+      "verification": "XOR 0xFF + Method-4",
+      "repo": "fujifilm-x-t20-firmware-tools"
+    },
+    {
+      "id": "fujifilm-x-h1",
+      "brand": "fujifilm",
+      "group": "cfw-full",
+      "model": "X-H1",
+      "soc": "X-Processor Pro",
+      "firmware": "FWUP0015.DAT (v2.15)",
+      "container": "Type 6",
+      "streams": "2 (ARM32 (32-bit))",
+      "support": "CFW-FULL",
+      "verification": "XOR 0xFF + Method-4 + Type-6 sums",
+      "repo": "fujifilm-x-h1-firmware-tools"
+    },
+    {
+      "id": "fujifilm-x10",
+      "brand": "fujifilm",
+      "group": "cfw-full",
+      "model": "X10",
+      "soc": "EXR Processor",
+      "firmware": "FPUPDATE.DAT (v2.01)",
+      "container": "Type 4",
+      "streams": "2 (ARM32 (32-bit))",
+      "support": "CFW-FULL",
+      "verification": "XOR 0xFF + Method-4",
+      "repo": "fujifilm-x10-firmware-tools"
+    },
+    {
+      "id": "fujifilm-x100f",
+      "brand": "fujifilm",
+      "group": "cfw-full",
+      "model": "X100F",
+      "soc": "X-Processor Pro",
+      "firmware": "FPUPDATE.DAT (v2.18)",
+      "container": "Type 4",
+      "streams": "2 (ARM32 (32-bit))",
+      "support": "CFW-FULL",
+      "verification": "XOR 0xFF + Method-4",
+      "repo": "fujifilm-x100f-firmware-tools"
+    },
+    {
+      "id": "fujifilm-x100s",
+      "brand": "fujifilm",
+      "group": "cfw-full",
+      "model": "X100S",
+      "soc": "EXR Processor II",
+      "firmware": "FPUPDATE.DAT (v1.33)",
+      "container": "Type 4",
+      "streams": "2 (ARM32 (32-bit))",
+      "support": "CFW-FULL",
+      "verification": "XOR 0xFF + Method-4",
+      "repo": "fujifilm-x100s-firmware-tools"
+    },
+    {
+      "id": "fujifilm-x100t",
+      "brand": "fujifilm",
+      "group": "cfw-full",
+      "model": "X100T",
+      "soc": "EXR Processor II",
+      "firmware": "FPUPDATE.DAT (v1.17)",
+      "container": "Type 4",
+      "streams": "2 (ARM32 (32-bit))",
+      "support": "CFW-FULL",
+      "verification": "XOR 0xFF + Method-4",
+      "repo": "fujifilm-x100t-firmware-tools"
+    },
+    {
+      "id": "fujifilm-x20",
+      "brand": "fujifilm",
+      "group": "cfw-full",
+      "model": "X20",
+      "soc": "EXR Processor II",
+      "firmware": "FPUPDATE.DAT (v1.03)",
+      "container": "Type 4",
+      "streams": "2 (ARM32 (32-bit))",
+      "support": "CFW-FULL",
+      "verification": "XOR 0xFF + Method-4",
+      "repo": "fujifilm-x20-firmware-tools"
+    },
+    {
+      "id": "fujifilm-x30",
+      "brand": "fujifilm",
+      "group": "cfw-full",
+      "model": "X30",
+      "soc": "EXR Processor II",
+      "firmware": "FPUPDATE.DAT (v1.03)",
+      "container": "Type 4",
+      "streams": "2 (ARM32 (32-bit))",
+      "support": "CFW-FULL",
+      "verification": "XOR 0xFF + Method-4",
+      "repo": "fujifilm-x30-firmware-tools"
+    },
+    {
+      "id": "fujifilm-x70",
+      "brand": "fujifilm",
+      "group": "cfw-full",
+      "model": "X70",
+      "soc": "EXR Processor II",
+      "firmware": "FPUPDATE.DAT (v1.16)",
+      "container": "Type 4",
+      "streams": "2 (ARM32 (32-bit))",
+      "support": "CFW-FULL",
+      "verification": "XOR 0xFF + Method-4",
+      "repo": "fujifilm-x70-firmware-tools"
+    },
+    {
+      "id": "fujifilm-xf1",
+      "brand": "fujifilm",
+      "group": "cfw-full",
+      "model": "XF1",
+      "soc": "other",
+      "firmware": "FPUPDATE.DAT (v1.01)",
+      "container": "Type 4",
+      "streams": "2 (ARM32 (32-bit))",
+      "support": "CFW-FULL",
+      "verification": "XOR 0xFF + Method-4",
+      "repo": "fujifilm-xf1-firmware-tools"
+    },
+    {
+      "id": "fujifilm-xq1",
+      "brand": "fujifilm",
+      "group": "cfw-full",
+      "model": "XQ1",
+      "soc": "EXR Processor II",
+      "firmware": "FPUPDATE.DAT (v1.33)",
+      "container": "Type 4",
+      "streams": "2 (ARM32 (32-bit))",
+      "support": "CFW-FULL",
+      "verification": "XOR 0xFF + Method-4",
+      "repo": "fujifilm-xq1-firmware-tools"
+    },
+    {
+      "id": "fujifilm-xq2",
+      "brand": "fujifilm",
+      "group": "cfw-full",
+      "model": "XQ2",
+      "soc": "EXR Processor II",
+      "firmware": "FPUPDATE.DAT (v1.01)",
+      "container": "Type 4",
+      "streams": "2 (ARM32 (32-bit))",
+      "support": "CFW-FULL",
+      "verification": "XOR 0xFF + Method-4",
+      "repo": "fujifilm-xq2-firmware-tools"
+    },
+    {
+      "id": "fujifilm-gfx100rf",
+      "brand": "fujifilm",
+      "group": "read-only",
+      "model": "GFX100RF",
+      "soc": "GFX/Other",
+      "firmware": "GXUP0008.DAT (v1.20)",
+      "container": "Type 8",
+      "streams": "6 (AArch64 (64-bit))",
+      "support": "READ-ONLY",
+      "verification": "ECDSA P-256 (72B)",
+      "repo": "fujifilm-gfx100rf-firmware-tools"
+    },
+    {
+      "id": "fujifilm-gfx100s",
+      "brand": "fujifilm",
+      "group": "read-only",
+      "model": "GFX100S",
+      "soc": "GFX/Other",
+      "firmware": "GXUP0004.DAT (v2.19)",
+      "container": "Type 6",
+      "streams": "4 (ARM32 (32-bit))",
+      "support": "READ-ONLY",
+      "verification": "XP5 Setup Envelope",
+      "repo": "fujifilm-gfx100s-firmware-tools"
+    },
+    {
+      "id": "fujifilm-x-e4",
+      "brand": "fujifilm",
+      "group": "read-only",
+      "model": "X-E4",
+      "soc": "X-Processor 4",
+      "firmware": "FWUP0026.DAT (v2.01)",
+      "container": "Type 6",
+      "streams": "4 (ARM32 (32-bit))",
+      "support": "READ-ONLY",
+      "verification": "XP5 Setup Envelope",
+      "repo": "fujifilm-x-e4-firmware-tools"
+    },
+    {
+      "id": "fujifilm-x-e5",
+      "brand": "fujifilm",
+      "group": "read-only",
+      "model": "X-E5",
+      "soc": "X-Processor 5",
+      "firmware": "FWUP0036.DAT (v1.18)",
+      "container": "Type 8",
+      "streams": "7 (AArch64 (64-bit))",
+      "support": "READ-ONLY",
+      "verification": "ECDSA P-256 (72B)",
+      "repo": "fujifilm-x-e5-firmware-tools"
+    },
+    {
+      "id": "fujifilm-x-h2",
+      "brand": "fujifilm",
+      "group": "read-only",
+      "model": "X-H2",
+      "soc": "X-Processor 5",
+      "firmware": "FWUP0028.DAT (v5.51)",
+      "container": "Type 6",
+      "streams": "4 (AArch64 (64-bit))",
+      "support": "READ-ONLY",
+      "verification": "XP5 Setup Envelope",
+      "repo": "fujifilm-x-h2-firmware-tools"
+    },
+    {
+      "id": "fujifilm-x-h2s",
+      "brand": "fujifilm",
+      "group": "read-only",
+      "model": "X-H2S",
+      "soc": "X-Processor 5",
+      "firmware": "FWUP0027.DAT (v7.49)",
+      "container": "Type 6",
+      "streams": "4 (AArch64 (64-bit))",
+      "support": "READ-ONLY",
+      "verification": "XP5 Setup Envelope",
+      "repo": "fujifilm-x-h2s-firmware-tools"
+    },
+    {
+      "id": "fujifilm-x-m5",
+      "brand": "fujifilm",
+      "group": "read-only",
+      "model": "X-M5",
+      "soc": "X-Processor 5",
+      "firmware": "FWUP0034.DAT (v1.48)",
+      "container": "Type 8",
+      "streams": "7 (AArch64 (64-bit))",
+      "support": "READ-ONLY",
+      "verification": "ECDSA P-256 (72B)",
+      "repo": "fujifilm-x-m5-firmware-tools"
+    },
+    {
+      "id": "fujifilm-x-pro3",
+      "brand": "fujifilm",
+      "group": "read-only",
+      "model": "X-Pro3",
+      "soc": "X-Processor 4",
+      "firmware": "FWUP0021.DAT (v2.00)",
+      "container": "Type 6",
+      "streams": "2 (ARM32 (32-bit))",
+      "support": "READ-ONLY",
+      "verification": "XP5 Setup Envelope",
+      "repo": "fujifilm-x-pro3-firmware-tools"
+    },
+    {
+      "id": "fujifilm-x-s10",
+      "brand": "fujifilm",
+      "group": "read-only",
+      "model": "X-S10",
+      "soc": "X-Processor 4",
+      "firmware": "FWUP0025.DAT (v3.17)",
+      "container": "Type 6",
+      "streams": "4 (ARM32 (32-bit))",
+      "support": "READ-ONLY",
+      "verification": "XP5 Setup Envelope",
+      "repo": "fujifilm-x-s10-firmware-tools"
+    },
+    {
+      "id": "fujifilm-x-s20",
+      "brand": "fujifilm",
+      "group": "read-only",
+      "model": "X-S20",
+      "soc": "X-Processor 5",
+      "firmware": "FWUP0031.DAT (v3.48)",
+      "container": "Type 6",
+      "streams": "4 (AArch64 (64-bit))",
+      "support": "READ-ONLY",
+      "verification": "XP5 Setup Envelope",
+      "repo": "fujifilm-x-s20-firmware-tools"
+    },
+    {
+      "id": "fujifilm-x-t3",
+      "brand": "fujifilm",
+      "group": "read-only",
+      "model": "X-T3",
+      "soc": "X-Processor 4",
+      "firmware": "FWUP0019.DAT (v5.17)",
+      "container": "Type 6",
+      "streams": "2 (ARM32 (32-bit))",
+      "support": "READ-ONLY",
+      "verification": "XP5 Setup Envelope",
+      "repo": "fujifilm-x-t3-firmware-tools"
+    },
+    {
+      "id": "fujifilm-x-t30",
+      "brand": "fujifilm",
+      "group": "read-only",
+      "model": "X-T30",
+      "soc": "X-Processor 4",
+      "firmware": "FWUP0020.DAT (v2.01)",
+      "container": "Type 6",
+      "streams": "2 (ARM32 (32-bit))",
+      "support": "READ-ONLY",
+      "verification": "XP5 Setup Envelope",
+      "repo": "fujifilm-x-t30-firmware-tools"
+    },
+    {
+      "id": "fujifilm-x-t30-ii",
+      "brand": "fujifilm",
+      "group": "read-only",
+      "model": "X-T30 II",
+      "soc": "X-Processor 4",
+      "firmware": "FWUP0029.DAT (v2.04)",
+      "container": "Type 6",
+      "streams": "4 (ARM32 (32-bit))",
+      "support": "READ-ONLY",
+      "verification": "XP5 Setup Envelope",
+      "repo": "fujifilm-x-t30-ii-firmware-tools"
+    },
+    {
+      "id": "fujifilm-x-t30-iii",
+      "brand": "fujifilm",
+      "group": "read-only",
+      "model": "X-T30 III",
+      "soc": "X-Processor 5",
+      "firmware": "FWUP0037.DAT (v1.16)",
+      "container": "Type 8",
+      "streams": "7 (AArch64 (64-bit))",
+      "support": "READ-ONLY",
+      "verification": "ECDSA P-256 (72B)",
+      "repo": "fujifilm-x-t30-iii-firmware-tools"
+    },
+    {
+      "id": "fujifilm-x-t4",
+      "brand": "fujifilm",
+      "group": "read-only",
+      "model": "X-T4",
+      "soc": "X-Processor 4",
+      "firmware": "FWUP0024.DAT (v2.18)",
+      "container": "Type 6",
+      "streams": "4 (ARM32 (32-bit))",
+      "support": "READ-ONLY",
+      "verification": "XP5 Setup Envelope",
+      "repo": "fujifilm-x-t4-firmware-tools"
+    },
+    {
+      "id": "fujifilm-x-t5",
+      "brand": "fujifilm",
+      "group": "read-only",
+      "model": "X-T5",
+      "soc": "X-Processor 5",
+      "firmware": "FWUP0030.DAT (v4.50)",
+      "container": "Type 6",
+      "streams": "4 (AArch64 (64-bit))",
+      "support": "READ-ONLY",
+      "verification": "XP5 Setup Envelope",
+      "repo": "fujifilm-x-t5-firmware-tools"
+    },
+    {
+      "id": "fujifilm-x-t50",
+      "brand": "fujifilm",
+      "group": "read-only",
+      "model": "X-T50",
+      "soc": "X-Processor 5",
+      "firmware": "FWUP0033.DAT (v1.50)",
+      "container": "Type 8",
+      "streams": "6 (AArch64 (64-bit))",
+      "support": "READ-ONLY",
+      "verification": "ECDSA P-256 (72B)",
+      "repo": "fujifilm-x-t50-firmware-tools"
+    },
+    {
+      "id": "fujifilm-x100v",
+      "brand": "fujifilm",
+      "group": "read-only",
+      "model": "X100V",
+      "soc": "X-Processor 4",
+      "firmware": "FPUPDATE.DAT (v3.01)",
+      "container": "Type 6",
+      "streams": "2 (ARM32 (32-bit))",
+      "support": "READ-ONLY",
+      "verification": "XP5 Setup Envelope",
+      "repo": "fujifilm-x100v-firmware-tools"
+    },
+    {
+      "id": "fujifilm-x100vi",
+      "brand": "fujifilm",
+      "group": "read-only",
+      "model": "X100VI",
+      "soc": "X-Processor 5",
+      "firmware": "FPUPDATE.DAT (v1.49)",
+      "container": "Type 8",
+      "streams": "6 (AArch64 (64-bit))",
+      "support": "READ-ONLY",
+      "verification": "ECDSA P-256 (72B)",
+      "repo": "fujifilm-x100vi-firmware-tools"
+    },
+    {
+      "id": "fujifilm-x-a3",
+      "brand": "fujifilm",
+      "group": "plaintext-length",
+      "model": "X-A3",
+      "firmware": "FWUP0011.DAT",
+      "container": "ASCII LENGTH= (5 sections)",
+      "verification": "32-bit byte-sum (5/5 MATCH)",
+      "support": "PLAINTEXT",
+      "supportDetail": "info / unpack",
+      "repo": "fujifilm-x-a3-firmware-tools"
+    },
+    {
+      "id": "fujifilm-x-a5",
+      "brand": "fujifilm",
+      "group": "plaintext-length",
+      "model": "X-A5",
+      "firmware": "FWUP0016.DAT",
+      "container": "ASCII LENGTH=",
+      "verification": "32-bit byte-sum",
+      "support": "PLAINTEXT",
+      "supportDetail": "info / unpack",
+      "repo": "fujifilm-x-a5-firmware-tools"
+    },
+    {
+      "id": "fujifilm-x-a7",
+      "brand": "fujifilm",
+      "group": "plaintext-length",
+      "model": "X-A7",
+      "firmware": "FWUP0022.DAT",
+      "container": "ASCII LENGTH=",
+      "verification": "32-bit byte-sum",
+      "support": "PLAINTEXT",
+      "supportDetail": "info / unpack",
+      "repo": "fujifilm-x-a7-firmware-tools"
+    },
+    {
+      "id": "fujifilm-x-a10",
+      "brand": "fujifilm",
+      "group": "plaintext-length",
+      "model": "X-A10",
+      "firmware": "FWUP0012.DAT",
+      "container": "ASCII LENGTH=",
+      "verification": "32-bit byte-sum",
+      "support": "PLAINTEXT",
+      "supportDetail": "info / unpack",
+      "repo": "fujifilm-x-a10-firmware-tools"
+    },
+    {
+      "id": "fujifilm-x-a20",
+      "brand": "fujifilm",
+      "group": "plaintext-length",
+      "model": "X-A20",
+      "firmware": "FWUP0017.DAT",
+      "container": "ASCII LENGTH=",
+      "verification": "32-bit byte-sum",
+      "support": "PLAINTEXT",
+      "supportDetail": "info / unpack",
+      "repo": "fujifilm-x-a20-firmware-tools"
+    },
+    {
+      "id": "fujifilm-x-t100",
+      "brand": "fujifilm",
+      "group": "plaintext-length",
+      "model": "X-T100",
+      "firmware": "FWUP0018.DAT",
+      "container": "ASCII LENGTH=",
+      "verification": "32-bit byte-sum",
+      "support": "PLAINTEXT",
+      "supportDetail": "info / unpack",
+      "repo": "fujifilm-x-t100-firmware-tools"
+    },
+    {
+      "id": "fujifilm-x-t200",
+      "brand": "fujifilm",
+      "group": "plaintext-length",
+      "model": "X-T200",
+      "firmware": "FWUP0023.DAT",
+      "container": "ASCII LENGTH=",
+      "verification": "32-bit byte-sum",
+      "support": "PLAINTEXT",
+      "supportDetail": "info / unpack",
+      "repo": "fujifilm-x-t200-firmware-tools"
+    },
+    {
+      "id": "nikon-coolpix-a",
+      "brand": "nikon",
+      "group": "nkpack",
+      "model": "COOLPIX A",
+      "soc": "EXPEED 2 / 3 (FR80 / ARM)",
+      "container": "XOR + nkpack",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "nikon-a-firmware-tools"
+    },
+    {
+      "id": "nikon-d300s",
+      "brand": "nikon",
+      "group": "nkpack",
+      "model": "D300S",
+      "soc": "EXPEED (FR80)",
+      "container": "XOR + nkpack",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "nikon-d300s-firmware-tools"
+    },
+    {
+      "id": "nikon-d3100",
+      "brand": "nikon",
+      "group": "nkpack",
+      "model": "D3100",
+      "soc": "EXPEED 2 (FR80)",
+      "container": "XOR + nkpack",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "nikon-d3100-firmware-tools"
+    },
+    {
+      "id": "nikon-d3200",
+      "brand": "nikon",
+      "group": "nkpack",
+      "model": "D3200",
+      "soc": "EXPEED 3 (FR80)",
+      "container": "XOR + nkpack",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "nikon-d3200-firmware-tools"
+    },
+    {
+      "id": "nikon-d3300",
+      "brand": "nikon",
+      "group": "nkpack",
+      "model": "D3300",
+      "soc": "EXPEED 4 (ARM)",
+      "container": "XOR + nkpack",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "nikon-d3300-firmware-tools"
+    },
+    {
+      "id": "nikon-d3s",
+      "brand": "nikon",
+      "group": "nkpack",
+      "model": "D3S",
+      "soc": "EXPEED (FR80)",
+      "container": "XOR + nkpack",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "nikon-d3s-firmware-tools"
+    },
+    {
+      "id": "nikon-d4",
+      "brand": "nikon",
+      "group": "nkpack",
+      "model": "D4",
+      "soc": "EXPEED 3 (FR80)",
+      "container": "XOR + nkpack",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "nikon-d4-firmware-tools"
+    },
+    {
+      "id": "nikon-d4s",
+      "brand": "nikon",
+      "group": "nkpack",
+      "model": "D4S",
+      "soc": "EXPEED 4 (ARM)",
+      "container": "XOR + nkpack",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "nikon-d4s-firmware-tools"
+    },
+    {
+      "id": "nikon-d5000",
+      "brand": "nikon",
+      "group": "nkpack",
+      "model": "D5000",
+      "soc": "EXPEED (FR80)",
+      "container": "XOR + nkpack",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "nikon-d5000-firmware-tools"
+    },
+    {
+      "id": "nikon-d5100",
+      "brand": "nikon",
+      "group": "nkpack",
+      "model": "D5100",
+      "soc": "EXPEED 2 (FR80)",
+      "container": "XOR + nkpack",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "nikon-d5100-firmware-tools"
+    },
+    {
+      "id": "nikon-d5200",
+      "brand": "nikon",
+      "group": "nkpack",
+      "model": "D5200",
+      "soc": "EXPEED 3 (FR80)",
+      "container": "XOR + nkpack",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "nikon-d5200-firmware-tools"
+    },
+    {
+      "id": "nikon-d5300",
+      "brand": "nikon",
+      "group": "nkpack",
+      "model": "D5300",
+      "soc": "EXPEED 4 (ARM)",
+      "container": "XOR + nkpack",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "nikon-d5300-firmware-tools"
+    },
+    {
+      "id": "nikon-d5500",
+      "brand": "nikon",
+      "group": "nkpack",
+      "model": "D5500",
+      "soc": "EXPEED 4 (ARM)",
+      "container": "XOR + nkpack",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "nikon-d5500-firmware-tools"
+    },
+    {
+      "id": "nikon-d600",
+      "brand": "nikon",
+      "group": "nkpack",
+      "model": "D600",
+      "soc": "EXPEED 3 (FR80)",
+      "container": "XOR + nkpack",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "nikon-d600-firmware-tools"
+    },
+    {
+      "id": "nikon-d610",
+      "brand": "nikon",
+      "group": "nkpack",
+      "model": "D610",
+      "soc": "EXPEED 3 (FR80)",
+      "container": "XOR + nkpack",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "nikon-d610-firmware-tools"
+    },
+    {
+      "id": "nikon-d7000",
+      "brand": "nikon",
+      "group": "nkpack",
+      "model": "D7000",
+      "soc": "EXPEED 2 (FR80)",
+      "container": "XOR + nkpack",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "nikon-d7000-firmware-tools"
+    },
+    {
+      "id": "nikon-d7200",
+      "brand": "nikon",
+      "group": "nkpack",
+      "model": "D7200",
+      "soc": "EXPEED 4 (ARM)",
+      "container": "XOR + nkpack",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "nikon-d7200-firmware-tools"
+    },
+    {
+      "id": "nikon-d750",
+      "brand": "nikon",
+      "group": "nkpack",
+      "model": "D750",
+      "soc": "EXPEED 4 (ARM)",
+      "container": "XOR + nkpack",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "nikon-d750-firmware-tools"
+    },
+    {
+      "id": "nikon-d800",
+      "brand": "nikon",
+      "group": "nkpack",
+      "model": "D800",
+      "soc": "EXPEED 3 (FR80)",
+      "container": "XOR + nkpack",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "nikon-d800-firmware-tools"
+    },
+    {
+      "id": "nikon-d800e",
+      "brand": "nikon",
+      "group": "nkpack",
+      "model": "D800E",
+      "soc": "EXPEED 3 (FR80)",
+      "container": "XOR + nkpack",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "nikon-d800e-firmware-tools"
+    },
+    {
+      "id": "nikon-d810",
+      "brand": "nikon",
+      "group": "nkpack",
+      "model": "D810",
+      "soc": "EXPEED 4 (ARM)",
+      "container": "XOR + nkpack",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "nikon-d810-firmware-tools"
+    },
+    {
+      "id": "nikon-d810a",
+      "brand": "nikon",
+      "group": "nkpack",
+      "model": "D810A",
+      "soc": "EXPEED 4 (ARM)",
+      "container": "XOR + nkpack",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "nikon-d810a-firmware-tools"
+    },
+    {
+      "id": "nikon-df",
+      "brand": "nikon",
+      "group": "nkpack",
+      "model": "Df",
+      "soc": "EXPEED 3 (FR80)",
+      "container": "XOR + nkpack",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "nikon-df-firmware-tools"
+    },
+    {
+      "id": "fujifilm-finepix-f200exr",
+      "brand": "fujifilm",
+      "group": "cfw-full",
+      "model": "FinePix F200EXR",
+      "soc": "FinePix",
+      "firmware": "FPUPDATE.DAT (v1.20)",
+      "container": "Type 3",
+      "streams": "1 (ARM32 (32-bit))",
+      "support": "CFW-FULL",
+      "verification": "XOR 0xFF (Raw)",
+      "repo": "fujifilm-finepix-f200exr-firmware-tools"
+    }
+  ]
+}
