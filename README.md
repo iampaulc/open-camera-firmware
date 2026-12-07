@@ -163,10 +163,10 @@ If you own an `encMode=3` camera (or donor board) and can pull a raw **SPI NOR f
 
 </details>
 
-### Fujifilm (27 CFW-FULL + 19 Read-Only + 7 Plaintext `LENGTH=`)
+### Fujifilm (28 CFW-FULL + 19 Read-Only + 7 Plaintext `LENGTH=`)
 
 <details>
-<summary><strong>CFW-FULL — Type 3 / 4 / 5 / 6 (27 verified models: <code>XOR 0xFF</code> + Method-4 LZSS / Type 3 Raw)</strong></summary>
+<summary><strong>CFW-FULL — Type 3 / 4 / 5 / 6 (28 verified models: <code>XOR 0xFF</code> + Method-4 LZSS / Type 3 Raw)</strong></summary>
 
 | Model | Processor | Firmware Tested | Type | Streams | Verification | Companion Repo |
 | :--- | :--- | :--- | :---: | :--- | :--- | :--- |
