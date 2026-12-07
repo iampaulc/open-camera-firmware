@@ -762,7 +762,7 @@
       "partitions": "24 (8 plain/sparse, 16 encrypted)",
       "support": "READ-ONLY",
       "verification": "Partial (Read-only `info`/`unpack` — NO CFW)",
-      "repo": null
+      "repo": "lumix-lf1-firmware-tools"
     },
     {
       "id": "lumix-dmc-zs60",
@@ -775,7 +775,7 @@
       "partitions": "22 (4 plain/sparse, 18 encrypted)",
       "support": "READ-ONLY",
       "verification": "Partial (Read-only `info`/`unpack` — NO CFW)",
-      "repo": null
+      "repo": "lumix-zs60-firmware-tools"
     },
     {
       "id": "lumix-dmc-sz9",
@@ -788,7 +788,7 @@
       "partitions": "26 (5 plain/sparse, 21 encrypted)",
       "support": "READ-ONLY",
       "verification": "Partial (Read-only `info`/`unpack` — NO CFW)",
-      "repo": null
+      "repo": "lumix-sz9-firmware-tools"
     },
     {
       "id": "leica-d-lux-4",

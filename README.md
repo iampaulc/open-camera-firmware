@@ -5,7 +5,7 @@
 <!-- AUTO:STATS:START -->
 | Verified Cameras | Companion Repos | Decompiled C Functions | Brands & Formats Supported |
 | :---: | :---: | :---: | :---: |
-| **135** *(53 Lumix + 4 Leica + 55 Fujifilm + 23 Nikon)* | **132** *(50 Lumix + 4 Leica + 55 Fujifilm + 23 Nikon)* | **1,000,000+** *(Ghidra 12.2)* | Lumix/Leica `UPD` (`encMode=1/2/3`, Raw M4/3) · Fujifilm `.DAT` (Type 3/4/5/6/7/8 + `LENGTH=`) · Nikon `.bin` (XOR + `nkpack`) |
+| **135** *(53 Lumix + 4 Leica + 55 Fujifilm + 23 Nikon)* | **135** *(53 Lumix + 4 Leica + 55 Fujifilm + 23 Nikon)* | **1,000,000+** *(Ghidra 12.2)* | Lumix/Leica `UPD` (`encMode=1/2/3`, Raw M4/3) · Fujifilm `.DAT` (Type 3/4/5/6/7/8 + `LENGTH=`) · Nikon `.bin` (XOR + `nkpack`) |
 
 **Navigation:** [Panasonic Lumix (53)](./SUPPORTED_CAMERAS.md#panasonic-lumix) · [Leica (4)](./SUPPORTED_CAMERAS.md#leica) · [Fujifilm (55)](./SUPPORTED_CAMERAS.md#fujifilm) · [Nikon (23)](./SUPPORTED_CAMERAS.md#nikon) · [Full Matrix](./SUPPORTED_CAMERAS.md) · [Architecture](#modular-architecture) · [Quick Start](#quick-start) · [Crypto Specs](#how-panasonic-upd-mode-2-works)
 <!-- AUTO:STATS:END -->
@@ -38,11 +38,11 @@
 
 | Brand | Total | CFW-FULL | Read-Only | Plaintext `LENGTH=` | Companion Repos | Supported Formats |
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
-| [**Panasonic Lumix**](./SUPPORTED_CAMERAS.md#panasonic-lumix) | 53 | **43** | 10 | 0 | 50 | `UPD` (`encMode=1/2/3`, Raw M4/3) |
+| [**Panasonic Lumix**](./SUPPORTED_CAMERAS.md#panasonic-lumix) | 53 | **43** | 10 | 0 | 53 | `UPD` (`encMode=1/2/3`, Raw M4/3) |
 | [**Leica**](./SUPPORTED_CAMERAS.md#leica) | 4 | **3** | 1 | 0 | 4 | Panasonic-OEM `UPD` (`encMode=1`, `.quf`) |
 | [**Fujifilm**](./SUPPORTED_CAMERAS.md#fujifilm) | 55 | **29** | 19 | 7 | 55 | `.DAT` (Type 3/4/5/6/7/8 + `LENGTH=`) |
 | [**Nikon**](./SUPPORTED_CAMERAS.md#nikon) | 23 | **23** | 0 | 0 | 23 | `.bin` (XOR + `nkpack`) |
-| [**All Brands (Full Matrix)**](./SUPPORTED_CAMERAS.md) | **135** | **98** | **30** | **7** | **132** | See [SUPPORTED_CAMERAS.md](./SUPPORTED_CAMERAS.md) for every model & companion repo |
+| [**All Brands (Full Matrix)**](./SUPPORTED_CAMERAS.md) | **135** | **98** | **30** | **7** | **135** | See [SUPPORTED_CAMERAS.md](./SUPPORTED_CAMERAS.md) for every model & companion repo |
 <!-- AUTO:COMPAT_SUMMARY:END -->
 
 ---

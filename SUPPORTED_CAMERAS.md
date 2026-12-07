@@ -3,13 +3,13 @@
 
 # Supported Cameras (135 Verified Models)
 
-> **135 verified camera models** and **132 companion repositories** (with decrypted partitions/streams and Ghidra 12.2 C decompilations), generated automatically from [`models.json`](./models.json).
+> **135 verified camera models** and **135 companion repositories** (with decrypted partitions/streams and Ghidra 12.2 C decompilations), generated automatically from [`models.json`](./models.json).
 
 **Jump to Brand:** [Panasonic Lumix (53)](#panasonic-lumix) · [Leica (4)](#leica) · [Fujifilm (55)](#fujifilm) · [Nikon (23)](#nikon) · [← Back to README](./README.md)
 
 | Brand | Verified Models | CFW-FULL | Read-Only | Plaintext `LENGTH=` | Companion Repos |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| [**Panasonic Lumix**](#panasonic-lumix) | 53 | 43 | 10 | 0 | 50 |
+| [**Panasonic Lumix**](#panasonic-lumix) | 53 | 43 | 10 | 0 | 53 |
 | [**Leica**](#leica) | 4 | 3 | 1 | 0 | 4 |
 | [**Fujifilm**](#fujifilm) | 55 | 29 | 19 | 7 | 55 |
 | [**Nikon**](#nikon) | 23 | 23 | 0 | 0 | 23 |
@@ -18,7 +18,7 @@
 
 ## Panasonic Lumix
 
-**53 verified models** · 43 `CFW-FULL` · 10 `Read-Only` · 50 companion repos
+**53 verified models** · 43 `CFW-FULL` · 10 `Read-Only` · 53 companion repos
 
 <details open>
 <summary><strong>Micro Four Thirds — M4/3 (9 models — <code>encMode=2</code> AES-128-CBC &amp; Raw 34-byte Framed)</strong></summary>
@@ -125,9 +125,9 @@ Keys indexed in [`keys.json`](./keys.json) (currently **DMC-GM1**, **DMC-GM5**) 
 | **DMC-GX8** | `GX8__V22.bin` | 23 (5 plain/sparse, 18 encrypted) | Partial (Read-only `info`/`unpack` — NO CFW) | [lumix-gx8-firmware-tools](https://github.com/iampaulc/lumix-gx8-firmware-tools) |
 | **DC-GX9** | `GX9__V15.bin` | 36 (9 plain/sparse, 27 encrypted) | Partial (Read-only `info`/`unpack` — NO CFW) | [lumix-gx9-firmware-tools](https://github.com/iampaulc/lumix-gx9-firmware-tools) |
 | **DMC-TZ40 / DMC-ZS30** | `TZ40_V13.bin` | 27 (7 plain/sparse, 20 encrypted) | Partial (Read-only `info`/`unpack` — NO CFW) | [lumix-tz40-firmware-tools](https://github.com/iampaulc/lumix-tz40-firmware-tools) |
-| **DMC-LF1** | `LF1__V12.bin` | 24 (8 plain/sparse, 16 encrypted) | Partial (Read-only `info`/`unpack` — NO CFW) | — |
-| **DMC-ZS60 / DMC-TZ80 / TZ81 / TZ82** | `ZS60_V12.bin` | 22 (4 plain/sparse, 18 encrypted) | Partial (Read-only `info`/`unpack` — NO CFW) | — |
-| **DMC-SZ9** | `SZ9__V13.bin` | 26 (5 plain/sparse, 21 encrypted) | Partial (Read-only `info`/`unpack` — NO CFW) | — |
+| **DMC-LF1** | `LF1__V12.bin` | 24 (8 plain/sparse, 16 encrypted) | Partial (Read-only `info`/`unpack` — NO CFW) | [lumix-lf1-firmware-tools](https://github.com/iampaulc/lumix-lf1-firmware-tools) |
+| **DMC-ZS60 / DMC-TZ80 / TZ81 / TZ82** | `ZS60_V12.bin` | 22 (4 plain/sparse, 18 encrypted) | Partial (Read-only `info`/`unpack` — NO CFW) | [lumix-zs60-firmware-tools](https://github.com/iampaulc/lumix-zs60-firmware-tools) |
+| **DMC-SZ9** | `SZ9__V13.bin` | 26 (5 plain/sparse, 21 encrypted) | Partial (Read-only `info`/`unpack` — NO CFW) | [lumix-sz9-firmware-tools](https://github.com/iampaulc/lumix-sz9-firmware-tools) |
 
 *(Other 2013+ Lumix models in the same `encMode=3` generation — such as **GH3, GH4, LX100, TZ60/ZS40, TZ70/ZS50, FT5, FZ80, FZ300, FZ1000, LX10, TZ100, TZ200**, etc. — share this layout.)*
 
