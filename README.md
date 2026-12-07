@@ -4,7 +4,7 @@
 
 | Verified Cameras | Companion Repos | Decompiled C Functions | Brands & Formats Supported |
 | :---: | :---: | :---: | :---: |
-| **134** *(54 Fujifilm + 4 Leica + 53 Lumix + 23 Nikon)* | **123** *(54 Fujifilm + 3 Leica + 43 Lumix + 23 Nikon)* | **1,000,000+** *(Ghidra 12.2)* | Lumix/Leica `UPD` (`encMode=1/2/3`, Raw M4/3) · Fujifilm `.DAT` (Type 3/4/5/6/7/8 + `LENGTH=`) · Nikon `.bin` (XOR + `nkpack`) |
+| **134** *(54 Fujifilm + 4 Leica + 53 Lumix + 23 Nikon)* | **128** *(54 Fujifilm + 3 Leica + 48 Lumix + 23 Nikon)* | **1,000,000+** *(Ghidra 12.2)* | Lumix/Leica `UPD` (`encMode=1/2/3`, Raw M4/3) · Fujifilm `.DAT` (Type 3/4/5/6/7/8 + `LENGTH=`) · Nikon `.bin` (XOR + `nkpack`) |
 
 **Navigation:** [Panasonic Lumix (48)](#panasonic-lumix-43-cfw-full--6-read-only) · [Leica (3)](#leica-3-cfw-full) · [Fujifilm (52)](#fujifilm-26-cfw-full--19-read-only--7-plaintext-length) · [Nikon (23)](#nikon-23-cfw-full) · [Architecture](#modular-architecture) · [Quick Start](#quick-start) · [Crypto Specs](#how-panasonic-upd-mode-2-works)
 
@@ -133,7 +133,11 @@ Keys indexed in [`keys.json`](./keys.json) (currently **DMC-GM1**, **DMC-GM5**) 
 | :--- | :--- | :--- | :--- |
 | **DMC-GM1** | `GM1__V11.bin` | 6 partitions (decrypted via `keys.json`) | **Read-only (`info`/`unpack`, 6/6 SHA-256 verified — NO CFW)** · [lumix-gm1-firmware-tools](https://github.com/iampaulc/lumix-gm1-firmware-tools) |
 | **DMC-GM5** | `GM5__V11.bin` | 8 partitions (decrypted via `keys.json`) | **Read-only (`info`/`unpack`, 8/8 SHA-256 verified — NO CFW)** · [lumix-gm5-firmware-tools](https://github.com/iampaulc/lumix-gm5-firmware-tools) |
-| **DMC-GX80 / DMC-GX85 / DMC-GX7MK2** *(ARMv7)* | `GX80_V13.bin` | 25 (4 plain/sparse, 21 encrypted) | **Read-only (`info`/`unpack`, 21/21 SHA-256 verified with `--key` — NO CFW)** |
+| **DMC-GX80 / DMC-GX85 / DMC-GX7MK2** *(ARMv7)* | `GX80_V13.bin` | 25 (4 plain/sparse, 21 encrypted) | **Read-only (`info`/`unpack`, 21/21 SHA-256 verified with `--key` — NO CFW)** · [lumix-gx80-firmware-tools](https://github.com/iampaulc/lumix-gx80-firmware-tools) |
+| **DMC-GX7** | `GX7__V13.bin` | 6 (0 plain/sparse, 6 encrypted) | **Partial (Read-only `info`/`unpack` — NO CFW)** · [lumix-gx7-firmware-tools](https://github.com/iampaulc/lumix-gx7-firmware-tools) |
+| **DMC-GX8** | `GX8__V22.bin` | 23 (5 plain/sparse, 18 encrypted) | **Partial (Read-only `info`/`unpack` — NO CFW)** · [lumix-gx8-firmware-tools](https://github.com/iampaulc/lumix-gx8-firmware-tools) |
+| **DC-GX9** | `GX9__V15.bin` | 36 (9 plain/sparse, 27 encrypted) | **Partial (Read-only `info`/`unpack` — NO CFW)** · [lumix-gx9-firmware-tools](https://github.com/iampaulc/lumix-gx9-firmware-tools) |
+| **DMC-TZ40 / DMC-ZS30** | `TZ40_V13.bin` | 27 (7 plain/sparse, 20 encrypted) | **Partial (Read-only `info`/`unpack` — NO CFW)** · [lumix-tz40-firmware-tools](https://github.com/iampaulc/lumix-tz40-firmware-tools) |
 | **DMC-LF1** | `LF1__V12.bin` | 24 (8 plain/sparse, 16 encrypted) | **Partial (Read-only `info`/`unpack` — NO CFW)** |
 | **DMC-ZS60 / DMC-TZ80 / TZ81 / TZ82** | `ZS60_V12.bin` | 22 (4 plain/sparse, 18 encrypted) | **Partial (Read-only `info`/`unpack` — NO CFW)** |
 | **DMC-SZ9** | `SZ9__V13.bin` | 26 (5 plain/sparse, 21 encrypted) | **Partial (Read-only `info`/`unpack` — NO CFW)** |
@@ -155,6 +159,7 @@ If you own an `encMode=3` camera (or donor board) and can pull a raw **SPI NOR f
 | **Leica D-Lux 4** *(LX3)* | Venus Engine IV (MN103S) | `DLX4_220.bin` | 8 | `0x77be0000` | **100% Bit-for-Bit** | [lumix-dlux4-firmware-tools](https://github.com/iampaulc/lumix-dlux4-firmware-tools) |
 | **Leica D-Lux 5** *(LX5)* | Venus Engine FHD (MN103S) | `DL5__V20.bin` | 15 | `0x77880000` | **100% Bit-for-Bit** | [lumix-dlux5-firmware-tools](https://github.com/iampaulc/lumix-dlux5-firmware-tools) |
 | **Leica V-Lux 20** *(TZ10)* | Venus Engine HD II (MN103S) | `VL20_V20.bin` | 16 | `0x77880000` | **100% Bit-for-Bit** | [lumix-vlux20-firmware-tools](https://github.com/iampaulc/lumix-vlux20-firmware-tools) |
+| **Leica Q (Typ 116)** *(CAYMN)* | Maestro II (Panasonic-OEM `.quf`) | `Q116_31_.quf` | 22 (2 plain, 20 encrypted) | `—` | **Partial (Read-only `info`/`unpack` — NO CFW)** | [leica-q-firmware-tools](https://github.com/iampaulc/leica-q-firmware-tools) |
 
 </details>
 
