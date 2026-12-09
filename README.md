@@ -14,6 +14,9 @@
 
 > **Decrypted firmwares, extracted partitions/streams, and Ghidra C decompilations are included directly in each companion repository** — ready to inspect, modify, repack, and re-sign (for all `CFW-FULL` models).
 
+> [!WARNING]
+> **Fujifilm Type-6 Flashing Warning (X-H1 Brick Report — Issue #4):** Type-6 custom firmware flashing is **NOT hardware-verified**. On a real **Fujifilm X-H1** (`FWUP0015.DAT`, Type 6 — see [fujifilm-x-h1-firmware-tools](https://github.com/iampaulc/fujifilm-x-h1-firmware-tools)), a structurally valid, checksum-matching patched firmware (`recompressMethod4` + `invert` + `resealType6Sums`, all Type-6 sums `MATCH`) was accepted and flashed by the camera updater, then **hard-bricked the body on reboot** (no top LCD, no `DISP/BACK + Power` recovery). A secondary boot-time integrity check on `stream_00` in NAND (or an IPL Method-4 decompressor constraint) is suspected. **Do not flash patched Type-6 Fujifilm firmwares until the X-Processor Pro IPL boot check is reverse-engineered.**
+
 <details>
 <summary><strong>Glossary &amp; Support Levels (What do <code>CFW-FULL</code>, <code>Read-Only</code>, <code>encMode</code>, <code>VMA</code> mean?)</strong></summary>
 

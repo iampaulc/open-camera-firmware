@@ -388,11 +388,11 @@ export function cmdInfo(filePath) {
   } else if (hdr.kind === 6 && !hdr.xp5SetupEnvelope) {
     const sums = computeType6Sums(buf);
     const allOk = sums.every(s => s.matches);
-    console.log(`Type-6 Integrity Sums : ${allOk ? '5/5 MATCH' : 'MISMATCH'}`);
+    console.log(`Type-6 Integrity Sums : ${allOk ? `${sums.length}/${sums.length} MATCH` : 'MISMATCH'}`);
     for (const s of sums) {
       console.log(`  - ${s.name.padEnd(10)} @${hex(s.storedAt, 4)}  range=${hex(s.start, 7)}+${hex(s.size, 7)}  stored=${hex(s.stored)}  calc=${hex(s.computed)}  [${s.matches ? 'OK' : 'FAIL'}]`);
     }
-    console.log(`Support Status        : FULL (Method-4 decompress/recompress + Type-6 reseal supported)`);
+    console.log(`Support Status        : UNVERIFIED / BRICK RISK (Method-4 + Type-6 reseal supported, NOT hardware-verified — X-H1 bricked on reboot in issue #4; secondary boot-time check suspected)`);
   } else if (hdr.xp5SetupEnvelope) {
     console.log(`Support Status        : READ-ONLY (X-Processor 5 signed setup envelope — unpack/RE supported)`);
   } else {
