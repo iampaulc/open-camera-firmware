@@ -263,7 +263,7 @@ export function parseUpdHeader(buf) {
 
 export function isEnc3Container(buf, info) {
   return (
-    info.encMode === 3 &&
+    (info.encMode === 3 || (info.encMode === 0 && info.hashMode === 3)) &&
     buf.length >= info.payloadOffset + 0x100 &&
     buf.subarray(info.payloadOffset, info.payloadOffset + 9).toString('ascii') === 'panasonic' &&
     buf.subarray(info.payloadOffset + 0xa0, info.payloadOffset + 0xa4).toString('ascii') === 'UPD\0'

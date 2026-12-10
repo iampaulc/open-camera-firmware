@@ -1,6 +1,8 @@
 /**
  * brands/nikon.mjs — Nikon DSLR / Nikon 1 / Z Firmware Module
- * Supports 3-table XOR cipher (from offset 0), BE32 module directory, and CRC-16 (0x1021).
+ * Supports:
+ *   - Legacy EXPEED 1-4 (CFW-FULL): 3-table XOR cipher (from offset 0), BE32 module directory, CRC-16 (0x1021).
+ *   - Gen 2 EXPEED 5/6/7 & Nikon Z5..Z9/Z50/Zfc (READ-ONLY): 0x20 digest + 0x20 plaintext spaces + 3-table XOR (from 0x20).
  */
 
 import fs from 'node:fs';
@@ -19,13 +21,17 @@ export function xorTransform(buf) {
   return out;
 }
 
+const CRC16_TAB = new Uint16Array(256);
+for (let i = 0; i < 256; i++) {
+  let c = i << 8;
+  for (let b = 0; b < 8; b++) c = (c & 0x8000) ? ((c << 1) ^ 0x1021) & 0xffff : (c << 1) & 0xffff;
+  CRC16_TAB[i] = c;
+}
+
 export function crc16(buf) {
   let crc = 0x0000;
   for (let i = 0; i < buf.length; i++) {
-    crc ^= buf[i] << 8;
-    for (let b = 0; b < 8; b++) {
-      crc = (crc & 0x8000) ? ((crc << 1) ^ 0x1021) & 0xffff : (crc << 1) & 0xffff;
-    }
+    crc = ((crc << 8) ^ CRC16_TAB[((crc >> 8) ^ buf[i]) & 0xff]) & 0xffff;
   }
   return crc;
 }
@@ -37,9 +43,37 @@ function isDecryptedContainer(buf) {
   return count >= 1 && count <= 32 && dirSize === 0x30 + count * 0x20;
 }
 
+function isGen2Header(buf) {
+  if (buf.length < 0x70) return false;
+  for (let i = 0x20; i < 0x40; i++) {
+    if (buf[i] !== 0x20) return false;
+  }
+  const headDec = xorTransform(buf.subarray(0x20, 0x70));
+  return isDecryptedContainer(headDec);
+}
+
+function decodeContainer(raw) {
+  if (isDecryptedContainer(raw)) {
+    return { gen: 1, encrypted: false, dec: raw, digestHex: null };
+  }
+  if (isGen2Header(raw)) {
+    const dec = xorTransform(raw.subarray(0x20));
+    dec.fill(0x20, 0, 0x20);
+    if (isDecryptedContainer(dec)) {
+      return { gen: 2, encrypted: true, dec, digestHex: raw.subarray(0, 0x20).toString('hex') };
+    }
+  }
+  const dec = xorTransform(raw);
+  if (isDecryptedContainer(dec)) {
+    return { gen: 1, encrypted: true, dec, digestHex: null };
+  }
+  throw new Error('Unsupported or unrecognized Nikon firmware container');
+}
+
 export function detect(head) {
   if (head.length < 0x50) return false;
   if (isDecryptedContainer(head)) return true;
+  if (isGen2Header(head)) return true;
   const dec = xorTransform(head);
   return isDecryptedContainer(dec);
 }
@@ -66,48 +100,68 @@ export function run(cmd, args) {
   const [a1, a2] = args;
   if (cmd === 'info') {
     const raw = fs.readFileSync(a1);
-    const encrypted = !isDecryptedContainer(raw);
-    const dec = encrypted ? xorTransform(raw) : raw;
+    const { gen, encrypted, dec, digestHex } = decodeContainer(raw);
     const { count, dirSize, modules } = parseContainer(dec);
-    const fileCrc = dec.readUInt16BE(dec.length - 2);
-    const calcCrc = crc16(dec.subarray(0, dec.length - 2));
+    const maxEnd = modules.reduce((mx, m) => Math.max(mx, m.offset + m.size), dirSize);
+    const crcOff = gen === 2 ? maxEnd : dec.length - 2;
+    const fileCrc = dec.readUInt16BE(crcOff);
+    const calcCrc = crc16(dec.subarray(0, crcOff));
     console.log(`File      : ${a1} (${raw.length} bytes)`);
     console.log(`SHA-256   : ${crypto.createHash('sha256').update(raw).digest('hex')}`);
-    console.log(`Encrypted : ${encrypted ? 'Yes (3-table XOR)' : 'No (plaintext)'}`);
+    if (gen === 2) {
+      console.log(`Container : Gen 2 (0x20 digest + 0x20 spaces + 3-table XOR @0x40)`);
+      console.log(`Digest    : ${digestHex} (@0x00..0x20)`);
+      console.log(`Support   : PARTIAL (READ-ONLY — 0x00..0x20 header digest unverified for re-signing)`);
+    } else {
+      console.log(`Encrypted : ${encrypted ? 'Yes (3-table XOR)' : 'No (plaintext)'}`);
+      console.log(`Support   : CFW-FULL`);
+    }
     console.log(`Modules   : ${count} (dirSize=0x${dirSize.toString(16)})`);
     console.log(`CRC-16    : 0x${fileCrc.toString(16).padStart(4, '0')} (calc: 0x${calcCrc.toString(16).padStart(4, '0')}) ${fileCrc === calcCrc ? 'OK' : 'MISMATCH'}`);
     for (const m of modules) {
-      console.log(`  - ${m.name.padEnd(16)} offset=0x${m.offset.toString(16).padStart(8, '0')} size=${m.size} bytes`);
+      const mBuf = dec.subarray(m.offset, m.offset + m.size);
+      const mcOk = mBuf.length >= 2 && mBuf.readUInt16BE(mBuf.length - 2) === crc16(mBuf.subarray(0, mBuf.length - 2));
+      console.log(`  - ${m.name.padEnd(16)} offset=0x${m.offset.toString(16).padStart(8, '0')} size=${m.size} bytes${gen === 2 ? ` [CRC ${mcOk ? 'OK' : 'MISMATCH'}]` : ''}`);
     }
     return;
   }
-  if (cmd === 'decrypt' || cmd === 'encrypt') {
+  if (cmd === 'decrypt') {
+    const raw = fs.readFileSync(a1);
+    const out = isGen2Header(raw) ? decodeContainer(raw).dec : xorTransform(raw);
+    fs.writeFileSync(a2, out);
+    console.log(`decrypt: ${a1} -> ${a2} (${out.length} bytes)`);
+    return;
+  }
+  if (cmd === 'encrypt') {
     const raw = fs.readFileSync(a1);
     const out = xorTransform(raw);
     fs.writeFileSync(a2, out);
-    console.log(`${cmd}: ${a1} -> ${a2} (${out.length} bytes)`);
+    console.log(`encrypt: ${a1} -> ${a2} (${out.length} bytes)`);
     return;
   }
   if (cmd === 'unpack') {
     const raw = fs.readFileSync(a1);
-    const encrypted = !isDecryptedContainer(raw);
-    const dec = encrypted ? xorTransform(raw) : raw;
+    const { gen, dec, digestHex } = decodeContainer(raw);
     const { count, dirSize, modules } = parseContainer(dec);
     fs.mkdirSync(a2, { recursive: true });
     for (const m of modules) {
       fs.writeFileSync(path.join(a2, m.name), dec.subarray(m.offset, m.offset + m.size));
     }
     const manifest = {
+      ...(gen === 2 ? { gen: 2, readOnly: true, digestHex } : {}),
       headerHex: dec.subarray(0, 0x30).toString('hex'),
       trailingBytesHex: dec.subarray(modules.reduce((mx, m) => Math.max(mx, m.offset + m.size), dirSize)).toString('hex'),
       modules,
     };
     fs.writeFileSync(path.join(a2, 'nikon_manifest.json'), JSON.stringify(manifest, null, 2));
-    console.log(`Unpacked ${count} module(s) to ${a2}/`);
+    console.log(`Unpacked ${count} module(s) to ${a2}/${gen === 2 ? ' (Gen 2 READ-ONLY)' : ''}`);
     return;
   }
   if (cmd === 'repack') {
     const manifest = JSON.parse(fs.readFileSync(path.join(a1, 'nikon_manifest.json'), 'utf8'));
+    if (manifest.readOnly || manifest.gen === 2) {
+      throw new Error('Gen 2 Nikon firmware is READ-ONLY (0x00..0x20 header digest unverified for re-signing)');
+    }
     const hdr = Buffer.from(manifest.headerHex, 'hex');
     const dirBuf = Buffer.alloc(manifest.modules.length * 0x20);
     let cursor = hdr.length + dirBuf.length;
