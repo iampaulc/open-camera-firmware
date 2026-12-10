@@ -1,15 +1,15 @@
 <!-- AUTO-GENERATED FILE — DO NOT EDIT MANUALLY. -->
 <!-- Edit models.json and run: node scripts/generate-docs.mjs -->
 
-# Supported Cameras (135 Verified Models)
+# Supported Cameras (155 Verified Models)
 
-> **135 verified camera models** and **135 companion repositories** (with decrypted partitions/streams and Ghidra 12.2 C decompilations), generated automatically from [`models.json`](./models.json).
+> **155 verified camera models** and **155 companion repositories** (with decrypted partitions/streams and Ghidra 12.2 C decompilations), generated automatically from [`models.json`](./models.json).
 
-**Jump to Brand:** [Panasonic Lumix (53)](#panasonic-lumix) · [Leica (4)](#leica) · [Fujifilm (55)](#fujifilm) · [Nikon (23)](#nikon) · [← Back to README](./README.md)
+**Jump to Brand:** [Panasonic Lumix (73)](#panasonic-lumix) · [Leica (4)](#leica) · [Fujifilm (55)](#fujifilm) · [Nikon (23)](#nikon) · [← Back to README](./README.md)
 
 | Brand | Verified Models | CFW-FULL | Read-Only | Plaintext `LENGTH=` | Companion Repos |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| [**Panasonic Lumix**](#panasonic-lumix) | 53 | 43 | 10 | 0 | 53 |
+| [**Panasonic Lumix**](#panasonic-lumix) | 73 | 45 | 28 | 0 | 73 |
 | [**Leica**](#leica) | 4 | 3 | 1 | 0 | 4 |
 | [**Fujifilm**](#fujifilm) | 55 | 29 | 19 | 7 | 55 |
 | [**Nikon**](#nikon) | 23 | 23 | 0 | 0 | 23 |
@@ -18,7 +18,7 @@
 
 ## Panasonic Lumix
 
-**53 verified models** · 43 `CFW-FULL` · 10 `Read-Only` · 53 companion repos
+**73 verified models** · 45 `CFW-FULL` · 28 `Read-Only` · 73 companion repos
 
 <details open>
 <summary><strong>Micro Four Thirds — M4/3 (9 models — <code>encMode=2</code> AES-128-CBC &amp; Raw 34-byte Framed)</strong></summary>
@@ -38,7 +38,7 @@
 </details>
 
 <details open>
-<summary><strong>Travel Zoom — TZ / ZS Series (7 models — <code>encMode=1</code> MT19937)</strong></summary>
+<summary><strong>Travel Zoom — TZ / ZS Series (8 models — <code>encMode=1</code> MT19937)</strong></summary>
 
 | Model | SoC / CPU | Firmware Tested | Partitions | SDRAM VMA (auto) | Roundtrip SHA-256 | Companion Repo |
 | :--- | :--- | :--- | :---: | :--- | :--- | :--- |
@@ -49,6 +49,7 @@
 | **DMC-TZ20 / DMC-ZS10** | Venus Engine FHD (MN103S) | `TZ20_V12.bin` | 17 | `0x7b600000` | **100% Bit-for-Bit** | [lumix-tz20-firmware-tools](https://github.com/iampaulc/lumix-tz20-firmware-tools) |
 | **DMC-TZ9 / DMC-ZS6** | Venus Engine HD II (MN103S) | `TZ9__V11.bin` | 13 | `0x77900000` | **100% Bit-for-Bit** | [lumix-tz9-firmware-tools](https://github.com/iampaulc/lumix-tz9-firmware-tools) |
 | **DMC-TZ65** | Venus Engine IV (MN103S) | `TZ65_110.bin` | 9 | `0x77900000` | **100% Bit-for-Bit** | [lumix-tz65-firmware-tools](https://github.com/iampaulc/lumix-tz65-firmware-tools) |
+| **DMC-TZ22** | Venus Engine FHD (MN103S) | `TZ20_V12.bin` | 17 | `0x7b600000` | **100% Bit-for-Bit** | [lumix-tz22-firmware-tools](https://github.com/iampaulc/lumix-tz22-firmware-tools) |
 
 </details>
 
@@ -76,7 +77,7 @@
 </details>
 
 <details open>
-<summary><strong>Compact — FS / FX / FH / FP / LS / S / ZX Series (20 models — <code>encMode=1</code> MT19937)</strong></summary>
+<summary><strong>Compact — FS / FX / FH / FP / LS / S / ZX Series (21 models — <code>encMode=1</code> MT19937)</strong></summary>
 
 | Model | SoC / CPU | Firmware Tested | Partitions | SDRAM VMA (auto) | Roundtrip SHA-256 | Companion Repo |
 | :--- | :--- | :--- | :---: | :--- | :--- | :--- |
@@ -100,11 +101,12 @@
 | **DMC-FX700** | Venus Engine FHD (MN103S) | `FX700V11.bin` | 15 | `0x77880000` | **100% Bit-for-Bit** | [lumix-fx700-firmware-tools](https://github.com/iampaulc/lumix-fx700-firmware-tools) |
 | **DMC-LS85** | Venus Engine IV (MN103S) | `LS85_110.bin` | 11 | `0x75be0000` | **100% Bit-for-Bit** | [lumix-ls85-firmware-tools](https://github.com/iampaulc/lumix-ls85-firmware-tools) |
 | **DMC-S1 / DMC-S3** | Venus Engine VI (MN103S) | `S1___V11.bin` | 12 | `0x77900000` | **100% Bit-for-Bit** | [lumix-s1-firmware-tools](https://github.com/iampaulc/lumix-s1-firmware-tools) |
+| **DMC-FS8** | Venus Engine (MN103S) | `FS7__110.bin` | 11 | `0x55be0000` | **100% Bit-for-Bit** | [lumix-fs8-firmware-tools](https://github.com/iampaulc/lumix-fs8-firmware-tools) |
 
 </details>
 
 <details open>
-<summary><strong>Partial Support — <code>encMode=3 / hashMode=3</code> Read-Only, NO CFW (10 models — 5-round AES-128-CBC decryption, ECDSA P-256 protected)</strong></summary>
+<summary><strong>Partial Support — <code>encMode=3 / hashMode=3</code> Read-Only, NO CFW (28 models — 5-round AES-128-CBC decryption, ECDSA P-256 protected)</strong></summary>
 
 `open-camera-firmware.mjs` (`info` and `unpack`) verifies the outer CRC-32 (`@0x040`) and parses the unencrypted container header (`"panasonic"` @ `0x200`, 64-byte **ECDSA P-256** signature @ `0x220`, inner `UPD\0` @ `0x2A0`, and 92-byte partition entries @ `0x2EC` containing each partition's 32-byte plaintext `SHA-256` and 16-byte `IV`).
 
@@ -128,6 +130,24 @@ Keys indexed in [`keys.json`](./keys.json) (currently **DMC-GM1**, **DMC-GM5**) 
 | **DMC-LF1** | `LF1__V12.bin` | 24 (8 plain/sparse, 16 encrypted) | Partial (Read-only `info`/`unpack` — NO CFW) | [lumix-lf1-firmware-tools](https://github.com/iampaulc/lumix-lf1-firmware-tools) |
 | **DMC-ZS60 / DMC-TZ80 / TZ81 / TZ82** | `ZS60_V12.bin` | 22 (4 plain/sparse, 18 encrypted) | Partial (Read-only `info`/`unpack` — NO CFW) | [lumix-zs60-firmware-tools](https://github.com/iampaulc/lumix-zs60-firmware-tools) |
 | **DMC-SZ9** | `SZ9__V13.bin` | 26 (5 plain/sparse, 21 encrypted) | Partial (Read-only `info`/`unpack` — NO CFW) | [lumix-sz9-firmware-tools](https://github.com/iampaulc/lumix-sz9-firmware-tools) |
+| **DC-BGH1** | `BGH1_V25.bin` | 47 (6 plain/sparse, 41 encrypted) | Partial (Read-only `info`/`unpack` — NO CFW) | [lumix-bgh1-firmware-tools](https://github.com/iampaulc/lumix-bgh1-firmware-tools) |
+| **DC-BS1H** | `BS1H_V14.bin` | 48 (7 plain/sparse, 41 encrypted) | Partial (Read-only `info`/`unpack` — NO CFW) | [lumix-bs1h-firmware-tools](https://github.com/iampaulc/lumix-bs1h-firmware-tools) |
+| **DC-S1** | `S1___V24.bin` | 53 (7 plain/sparse, 46 encrypted) | Partial (Read-only `info`/`unpack` — NO CFW) | [lumix-dc-s1-firmware-tools](https://github.com/iampaulc/lumix-dc-s1-firmware-tools) |
+| **DMC-FT5 / DMC-TS5** | `FT5__V14.bin` | 26 (7 plain/sparse, 19 encrypted) | Partial (Read-only `info`/`unpack` — NO CFW) | [lumix-ft5-firmware-tools](https://github.com/iampaulc/lumix-ft5-firmware-tools) |
+| **DC-FZ80 / DC-FZ82 / DC-FZ85** | `FZ80_V11.bin` | 22 (4 plain/sparse, 18 encrypted) | Partial (Read-only `info`/`unpack` — NO CFW) | [lumix-fz80-firmware-tools](https://github.com/iampaulc/lumix-fz80-firmware-tools) |
+| **DMC-FZ300 / DMC-FZ330** | `FZ300V22.bin` | 23 (5 plain/sparse, 18 encrypted) | Partial (Read-only `info`/`unpack` — NO CFW) | [lumix-fz300-firmware-tools](https://github.com/iampaulc/lumix-fz300-firmware-tools) |
+| **DMC-FZ1000** | `FZ1K_V22.bin` | 23 (6 plain/sparse, 17 encrypted) | Partial (Read-only `info`/`unpack` — NO CFW) | [lumix-fz1000-firmware-tools](https://github.com/iampaulc/lumix-fz1000-firmware-tools) |
+| **DMC-G7 / DMC-G70** | `G7___V22.bin` | 23 (5 plain/sparse, 18 encrypted) | Partial (Read-only `info`/`unpack` — NO CFW) | [lumix-g7-firmware-tools](https://github.com/iampaulc/lumix-g7-firmware-tools) |
+| **DMC-G80 / DMC-G81 / DMC-G85** | `G80__V16.bin` | 24 (4 plain/sparse, 20 encrypted) | Partial (Read-only `info`/`unpack` — NO CFW) | [lumix-g80-firmware-tools](https://github.com/iampaulc/lumix-g80-firmware-tools) |
+| **DC-G9** | `G9___V27.bin` | 49 (4 plain/sparse, 45 encrypted) | Partial (Read-only `info`/`unpack` — NO CFW) | [lumix-g9-firmware-tools](https://github.com/iampaulc/lumix-g9-firmware-tools) |
+| **DC-G9 II** | `G9m2_V27.bin` | 55 (13 plain/sparse, 42 encrypted) | Partial (Read-only `info`/`unpack` — NO CFW) | [lumix-g9m2-firmware-tools](https://github.com/iampaulc/lumix-g9m2-firmware-tools) |
+| **DC-G90 / DC-G91 / DC-G95** | `G90__V12.bin` | 38 (9 plain/sparse, 29 encrypted) | Partial (Read-only `info`/`unpack` — NO CFW) | [lumix-g90-firmware-tools](https://github.com/iampaulc/lumix-g90-firmware-tools) |
+| **DC-G97** | `G97__V13.bin` | 37 (8 plain/sparse, 29 encrypted) | Partial (Read-only `info`/`unpack` — NO CFW) | [lumix-g97-firmware-tools](https://github.com/iampaulc/lumix-g97-firmware-tools) |
+| **DC-G100 / DC-G110** | `G100_V13.bin` | 37 (8 plain/sparse, 29 encrypted) | Partial (Read-only `info`/`unpack`, `03_program.bin` plaintext ARMv7 16,042 funcs — NO CFW) | [lumix-g100-firmware-tools](https://github.com/iampaulc/lumix-g100-firmware-tools) |
+| **DC-G100D** | `G100DV15.bin` | 37 (8 plain/sparse, 29 encrypted) | Partial (Read-only `info`/`unpack` — NO CFW) | [lumix-g100d-firmware-tools](https://github.com/iampaulc/lumix-g100d-firmware-tools) |
+| **DC-GF9 / DC-GX800 / DC-GX850** | `GF9__V12.bin` | 23 (4 plain/sparse, 19 encrypted) | Partial (Read-only `info`/`unpack` — NO CFW) | [lumix-gf9-firmware-tools](https://github.com/iampaulc/lumix-gf9-firmware-tools) |
+| **DC-GF10 / DC-GX880** | `GF10AV12.bin` | 23 (4 plain/sparse, 19 encrypted) | Partial (Read-only `info`/`unpack` — NO CFW) | [lumix-gf10-firmware-tools](https://github.com/iampaulc/lumix-gf10-firmware-tools) |
+| **DC-GH5** | `GH5__V28.bin` | 40 (4 plain/sparse, 36 encrypted) | Partial (Read-only `info`/`unpack` — NO CFW) | [lumix-gh5-firmware-tools](https://github.com/iampaulc/lumix-gh5-firmware-tools) |
 
 *(Other 2013+ Lumix models in the same `encMode=3` generation — such as **GH3, GH4, LX100, TZ60/ZS40, TZ70/ZS50, FT5, FZ80, FZ300, FZ1000, LX10, TZ100, TZ200**, etc. — share this layout.)*
 
