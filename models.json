@@ -2602,6 +2602,16 @@
       "support": "CFW-FULL",
       "verification": "100% Bit-for-Bit",
       "repo": "nikon-1-v3-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-tz100",
+      "brand": "lumix",
+      "group": "tz",
+      "model": "DMC-TZ100",
+      "soc": "Venus Engine (MN103S / ARM)",
+      "support": "READ-ONLY",
+      "verification": "Partial (Read-only `info`/`unpack` — NO CFW)",
+      "repo": "lumix-tz100-firmware-tools"
     }
   ]
 }

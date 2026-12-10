@@ -1,15 +1,15 @@
 <!-- AUTO-GENERATED FILE — DO NOT EDIT MANUALLY. -->
 <!-- Edit models.json and run: node scripts/generate-docs.mjs -->
 
-# Supported Cameras (199 Verified Models)
+# Supported Cameras (200 Verified Models)
 
-> **199 verified camera models** and **199 companion repositories** (with decrypted partitions/streams and Ghidra 12.2 C decompilations), generated automatically from [`models.json`](./models.json).
+> **200 verified camera models** and **200 companion repositories** (with decrypted partitions/streams and Ghidra 12.2 C decompilations), generated automatically from [`models.json`](./models.json).
 
-**Jump to Brand:** [Panasonic Lumix (93)](#panasonic-lumix) · [Leica (4)](#leica) · [Fujifilm (55)](#fujifilm) · [Nikon (47)](#nikon) · [← Back to README](./README.md)
+**Jump to Brand:** [Panasonic Lumix (94)](#panasonic-lumix) · [Leica (4)](#leica) · [Fujifilm (55)](#fujifilm) · [Nikon (47)](#nikon) · [← Back to README](./README.md)
 
 | Brand | Verified Models | CFW-FULL | Read-Only | Plaintext `LENGTH=` | Companion Repos |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| [**Panasonic Lumix**](#panasonic-lumix) | 93 | 45 | 48 | 0 | 93 |
+| [**Panasonic Lumix**](#panasonic-lumix) | 94 | 45 | 49 | 0 | 94 |
 | [**Leica**](#leica) | 4 | 3 | 1 | 0 | 4 |
 | [**Fujifilm**](#fujifilm) | 55 | 29 | 19 | 7 | 55 |
 | [**Nikon**](#nikon) | 47 | 30 | 17 | 0 | 47 |
@@ -18,7 +18,7 @@
 
 ## Panasonic Lumix
 
-**93 verified models** · 45 `CFW-FULL` · 48 `Read-Only` · 93 companion repos
+**94 verified models** · 45 `CFW-FULL` · 49 `Read-Only` · 94 companion repos
 
 <details open>
 <summary><strong>Micro Four Thirds — M4/3 (9 models — <code>encMode=2</code> AES-128-CBC &amp; Raw 34-byte Framed)</strong></summary>
@@ -38,7 +38,7 @@
 </details>
 
 <details open>
-<summary><strong>Travel Zoom — TZ / ZS Series (8 models — <code>encMode=1</code> MT19937)</strong></summary>
+<summary><strong>Travel Zoom — TZ / ZS Series (9 models — <code>encMode=1</code> MT19937)</strong></summary>
 
 | Model | SoC / CPU | Firmware Tested | Partitions | SDRAM VMA (auto) | Roundtrip SHA-256 | Companion Repo |
 | :--- | :--- | :--- | :---: | :--- | :--- | :--- |
@@ -50,6 +50,7 @@
 | **DMC-TZ9 / DMC-ZS6** | Venus Engine HD II (MN103S) | `TZ9__V11.bin` | 13 | `0x77900000` | **100% Bit-for-Bit** | [lumix-tz9-firmware-tools](https://github.com/iampaulc/lumix-tz9-firmware-tools) |
 | **DMC-TZ65** | Venus Engine IV (MN103S) | `TZ65_110.bin` | 9 | `0x77900000` | **100% Bit-for-Bit** | [lumix-tz65-firmware-tools](https://github.com/iampaulc/lumix-tz65-firmware-tools) |
 | **DMC-TZ22** | Venus Engine FHD (MN103S) | `TZ20_V12.bin` | 17 | `0x7b600000` | **100% Bit-for-Bit** | [lumix-tz22-firmware-tools](https://github.com/iampaulc/lumix-tz22-firmware-tools) |
+| **DMC-TZ100** | Venus Engine (MN103S / ARM) | — | undefined | — | **Partial (Read-only `info`/`unpack` — NO CFW)** | [lumix-tz100-firmware-tools](https://github.com/iampaulc/lumix-tz100-firmware-tools) |
 
 </details>
 
