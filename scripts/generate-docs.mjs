@@ -162,6 +162,22 @@ const GROUPS = {
         formatRepo(m.repo, owner),
       ],
     },
+    {
+      id: 'oem-non-upd',
+      title: 'Non-UPD / OEM Plaintext Firmware (Read-Only)',
+      subtitle: 'Sanyo/Xacti MIPS32 Raw Flash &amp; Pre-UPD Plaintext Images',
+      intro: 'These Lumix compact/bridge models use plaintext OEM firmware images (e.g. Sanyo/Xacti MIPS32 raw flash `.elf`/`firmware.bin`) rather than the Panasonic `UPD\\0` container, and are directly readable for Ghidra reverse engineering.',
+      columns: ['Model', 'SoC / CPU', 'Firmware Tested', 'Support Level', 'Notes / Decompilation', 'Companion Repo'],
+      align: [':---', ':---', ':---', ':---', ':---', ':---'],
+      renderRow: (m, owner) => [
+        formatModelName(m),
+        m.soc,
+        formatFirmware(m.firmware),
+        `\`${m.support}\``,
+        m.verification,
+        formatRepo(m.repo, owner),
+      ],
+    },
   ],
   leica: [
     {

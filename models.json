@@ -1880,6 +1880,39 @@
       "repo": "nikon-d850-firmware-tools"
     },
     {
+      "id": "nikon-z5",
+      "brand": "nikon",
+      "group": "gen2-readonly",
+      "model": "Z5",
+      "soc": "EXPEED 6 (ARM)",
+      "container": "Gen 2 (0x20 digest + XOR + nkpack)",
+      "support": "READ-ONLY",
+      "verification": "CRC-16 Verified (Read-only — NO CFW)",
+      "repo": "nikon-z5-firmware-tools"
+    },
+    {
+      "id": "nikon-z6",
+      "brand": "nikon",
+      "group": "gen2-readonly",
+      "model": "Z6",
+      "soc": "EXPEED 6 (ARM)",
+      "container": "Gen 2 (0x20 digest + XOR + nkpack)",
+      "support": "READ-ONLY",
+      "verification": "CRC-16 Verified (Read-only — NO CFW)",
+      "repo": "nikon-z6-firmware-tools"
+    },
+    {
+      "id": "nikon-z7",
+      "brand": "nikon",
+      "group": "gen2-readonly",
+      "model": "Z7",
+      "soc": "EXPEED 6 (ARM)",
+      "container": "Gen 2 (0x20 digest + XOR + nkpack)",
+      "support": "READ-ONLY",
+      "verification": "CRC-16 Verified (Read-only — NO CFW)",
+      "repo": "nikon-z7-firmware-tools"
+    },
+    {
       "id": "fujifilm-finepix-f200exr",
       "brand": "fujifilm",
       "group": "cfw-full",
@@ -2194,6 +2227,97 @@
       "support": "READ-ONLY",
       "verification": "Partial (Read-only `info`/`unpack` — NO CFW)",
       "repo": "lumix-gh7-firmware-tools"
+    },
+    {
+      "id": "lumix-dc-s1h",
+      "brand": "lumix",
+      "group": "encmode3",
+      "model": "DC-S1H",
+      "firmware": [
+        "S1H__V28.bin"
+      ],
+      "partitions": "53 (7 plain/sparse, 46 encrypted)",
+      "support": "READ-ONLY",
+      "verification": "Partial (Read-only `info`/`unpack` — NO CFW)",
+      "repo": "lumix-s1h-firmware-tools"
+    },
+    {
+      "id": "lumix-dc-s1r",
+      "brand": "lumix",
+      "group": "encmode3",
+      "model": "DC-S1R",
+      "firmware": [
+        "S1R__V21.bin"
+      ],
+      "partitions": "53 (7 plain/sparse, 46 encrypted)",
+      "support": "READ-ONLY",
+      "verification": "Partial (Read-only `info`/`unpack` — NO CFW)",
+      "repo": "lumix-s1r-firmware-tools"
+    },
+    {
+      "id": "lumix-dc-s5",
+      "brand": "lumix",
+      "group": "encmode3",
+      "model": "DC-S5",
+      "firmware": [
+        "S5___V29.bin"
+      ],
+      "partitions": "48 (7 plain/sparse, 41 encrypted)",
+      "support": "READ-ONLY",
+      "verification": "Partial (Read-only `info`/`unpack` — NO CFW)",
+      "repo": "lumix-s5-firmware-tools"
+    },
+    {
+      "id": "lumix-dc-s9",
+      "brand": "lumix",
+      "group": "encmode3",
+      "model": "DC-S9",
+      "firmware": [
+        "S9___V21.bin"
+      ],
+      "partitions": "55 (13 plain/sparse, 42 encrypted)",
+      "support": "READ-ONLY",
+      "verification": "Partial (Read-only `info`/`unpack` — NO CFW)",
+      "repo": "lumix-s9-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-lz40",
+      "brand": "lumix",
+      "group": "oem-non-upd",
+      "model": "DMC-LZ40",
+      "soc": "Sanyo/Xacti (MIPS32)",
+      "firmware": [
+        "firmware.bin"
+      ],
+      "support": "READ-ONLY",
+      "verification": "Plaintext raw flash",
+      "repo": "lumix-lz40-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-sz8",
+      "brand": "lumix",
+      "group": "oem-non-upd",
+      "model": "DMC-SZ8",
+      "soc": "Sanyo/Xacti (MIPS32)",
+      "firmware": [
+        "firmware.bin"
+      ],
+      "support": "READ-ONLY",
+      "verification": "Plaintext raw flash (6,133 Ghidra funcs)",
+      "repo": "lumix-sz8-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-sz10",
+      "brand": "lumix",
+      "group": "oem-non-upd",
+      "model": "DMC-SZ10",
+      "soc": "Sanyo/Xacti (MIPS32)",
+      "firmware": [
+        "CK36400.elf"
+      ],
+      "support": "READ-ONLY",
+      "verification": "Plaintext raw flash (5,838 Ghidra funcs)",
+      "repo": "lumix-sz10-firmware-tools"
     }
   ]
 }
