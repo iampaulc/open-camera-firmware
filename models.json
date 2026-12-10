@@ -1902,6 +1902,17 @@
       "repo": "nikon-z6-firmware-tools"
     },
     {
+      "id": "nikon-z6ii",
+      "brand": "nikon",
+      "group": "gen2-readonly",
+      "model": "Z6 II",
+      "soc": "EXPEED 6 (ARM)",
+      "container": "Gen 2 (0x20 digest + XOR + nkpack)",
+      "support": "READ-ONLY",
+      "verification": "CRC-16 Verified (Read-only — NO CFW)",
+      "repo": "nikon-z6ii-firmware-tools"
+    },
+    {
       "id": "nikon-z7",
       "brand": "nikon",
       "group": "gen2-readonly",
@@ -2325,6 +2336,123 @@
       "repo": "lumix-s9-firmware-tools"
     },
     {
+      "id": "lumix-dmc-lx10",
+      "brand": "lumix",
+      "group": "encmode3",
+      "model": "DMC-LX10",
+      "firmware": [
+        "LX10_V12.bin"
+      ],
+      "partitions": "22 (4 plain/sparse, 18 encrypted)",
+      "support": "READ-ONLY",
+      "verification": "Partial (Read-only `info`/`unpack` — NO CFW)",
+      "repo": "lumix-lx10-firmware-tools"
+    },
+    {
+      "id": "lumix-dc-lx100m2",
+      "brand": "lumix",
+      "group": "encmode3",
+      "model": "DC-LX100M2",
+      "firmware": [
+        "LX1M2V11.bin"
+      ],
+      "partitions": "33 (9 plain/sparse, 24 encrypted)",
+      "support": "READ-ONLY",
+      "verification": "Partial (Read-only `info`/`unpack` — NO CFW)",
+      "repo": "lumix-lx100m2-firmware-tools"
+    },
+    {
+      "id": "lumix-dc-s1m2",
+      "brand": "lumix",
+      "group": "encmode3",
+      "model": "DC-S1M2",
+      "firmware": [
+        "S1m2_V15.bin"
+      ],
+      "partitions": "62 (13 plain/sparse, 49 encrypted)",
+      "support": "READ-ONLY",
+      "verification": "Partial (Read-only `info`/`unpack` — NO CFW)",
+      "repo": "lumix-s1m2-firmware-tools"
+    },
+    {
+      "id": "lumix-dc-s1m2es",
+      "brand": "lumix",
+      "group": "encmode3",
+      "model": "DC-S1M2ES",
+      "firmware": [
+        "S1m2EV15.bin"
+      ],
+      "partitions": "62 (13 plain/sparse, 49 encrypted)",
+      "support": "READ-ONLY",
+      "verification": "Partial (Read-only `info`/`unpack` — NO CFW)",
+      "repo": "lumix-s1m2es-firmware-tools"
+    },
+    {
+      "id": "lumix-dc-s1rm2",
+      "brand": "lumix",
+      "group": "encmode3",
+      "model": "DC-S1RM2",
+      "firmware": [
+        "S1Rm2V16.bin"
+      ],
+      "partitions": "61 (13 plain/sparse, 48 encrypted)",
+      "support": "READ-ONLY",
+      "verification": "Partial (Read-only `info`/`unpack` — NO CFW)",
+      "repo": "lumix-s1rm2-firmware-tools"
+    },
+    {
+      "id": "lumix-dc-s5m2",
+      "brand": "lumix",
+      "group": "encmode3",
+      "model": "DC-S5M2",
+      "firmware": [
+        "S5m2_V37.bin"
+      ],
+      "partitions": "58 (15 plain/sparse, 43 encrypted)",
+      "support": "READ-ONLY",
+      "verification": "Partial (Read-only `info`/`unpack` — NO CFW)",
+      "repo": "lumix-s5m2-firmware-tools"
+    },
+    {
+      "id": "lumix-dc-s5m2x",
+      "brand": "lumix",
+      "group": "encmode3",
+      "model": "DC-S5M2X",
+      "firmware": [
+        "S5m2XV27.bin"
+      ],
+      "partitions": "58 (15 plain/sparse, 43 encrypted)",
+      "support": "READ-ONLY",
+      "verification": "Partial (Read-only `info`/`unpack` — NO CFW)",
+      "repo": "lumix-s5m2x-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-sz5",
+      "brand": "lumix",
+      "group": "encmode3",
+      "model": "DMC-SZ5",
+      "firmware": [
+        "SZ5__V12.bin"
+      ],
+      "partitions": "20 (4 plain/sparse, 16 encrypted)",
+      "support": "READ-ONLY",
+      "verification": "Partial (Read-only `info`/`unpack` — NO CFW)",
+      "repo": "lumix-sz5-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-sz7",
+      "brand": "lumix",
+      "group": "encmode3",
+      "model": "DMC-SZ7",
+      "firmware": [
+        "SZ7__V11.bin"
+      ],
+      "partitions": "17 (5 plain/sparse, 12 encrypted)",
+      "support": "READ-ONLY",
+      "verification": "Partial (Read-only `info`/`unpack` — NO CFW)",
+      "repo": "lumix-sz7-firmware-tools"
+    },
+    {
       "id": "lumix-dmc-lz40",
       "brand": "lumix",
       "group": "oem-non-upd",
@@ -2362,6 +2490,19 @@
       "support": "READ-ONLY",
       "verification": "Plaintext raw flash (5,838 Ghidra funcs)",
       "repo": "lumix-sz10-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-ls5",
+      "brand": "lumix",
+      "group": "oem-non-upd",
+      "model": "DMC-LS5",
+      "soc": "Sanyo/Xacti (MIPS32)",
+      "firmware": [
+        "PDCE570a.elf"
+      ],
+      "support": "READ-ONLY",
+      "verification": "Plaintext raw flash",
+      "repo": "lumix-ls5-firmware-tools"
     }
   ]
 }
