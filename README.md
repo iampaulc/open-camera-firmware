@@ -5,9 +5,9 @@
 <!-- AUTO:STATS:START -->
 | Verified Cameras | Support Breakdown | Companion Repos | Decompiled C Functions | Brands & Formats Supported |
 | :---: | :---: | :---: | :---: | :---: |
-| **175** *(83 Lumix + 4 Leica + 55 Fujifilm + 33 Nikon)* | **100 CFW-FULL** · **68 Read-Only** · **7 Plaintext** | **175** *(83 Lumix + 4 Leica + 55 Fujifilm + 33 Nikon)* | **1,000,000+** *(Ghidra 12.2)* | Lumix/Leica `UPD` (`encMode=1/2/3`, Raw M4/3) · Fujifilm `.DAT` (Type 3/4/5/6/7/8 + `LENGTH=`) · Nikon `.bin` (XOR + `nkpack`) |
+| **179** *(83 Lumix + 4 Leica + 55 Fujifilm + 37 Nikon)* | **100 CFW-FULL** · **72 Read-Only** · **7 Plaintext** | **179** *(83 Lumix + 4 Leica + 55 Fujifilm + 37 Nikon)* | **1,000,000+** *(Ghidra 12.2)* | Lumix/Leica `UPD` (`encMode=1/2/3`, Raw M4/3) · Fujifilm `.DAT` (Type 3/4/5/6/7/8 + `LENGTH=`) · Nikon `.bin` (XOR + `nkpack`) |
 
-**Navigation:** [Panasonic Lumix (83)](./SUPPORTED_CAMERAS.md#panasonic-lumix) · [Leica (4)](./SUPPORTED_CAMERAS.md#leica) · [Fujifilm (55)](./SUPPORTED_CAMERAS.md#fujifilm) · [Nikon (33)](./SUPPORTED_CAMERAS.md#nikon) · [Full Matrix](./SUPPORTED_CAMERAS.md) · [Architecture](#modular-architecture) · [Quick Start](#quick-start) · [Crypto Specs](#how-panasonic-upd-mode-2-works)
+**Navigation:** [Panasonic Lumix (83)](./SUPPORTED_CAMERAS.md#panasonic-lumix) · [Leica (4)](./SUPPORTED_CAMERAS.md#leica) · [Fujifilm (55)](./SUPPORTED_CAMERAS.md#fujifilm) · [Nikon (37)](./SUPPORTED_CAMERAS.md#nikon) · [Full Matrix](./SUPPORTED_CAMERAS.md) · [Architecture](#modular-architecture) · [Quick Start](#quick-start) · [Crypto Specs](#how-panasonic-upd-mode-2-works)
 <!-- AUTO:STATS:END -->
 
 ---
@@ -35,7 +35,7 @@
 ---
 
 <!-- AUTO:COMPAT_SUMMARY:START -->
-## Supported Cameras (175 Verified Models)
+## Supported Cameras (179 Verified Models)
 
 > Full per-model compatibility tables, SDRAM VMA addresses, firmware versions, and companion repositories are maintained in **[SUPPORTED_CAMERAS.md](./SUPPORTED_CAMERAS.md)** (auto-generated from [`models.json`](./models.json)).
 
@@ -44,8 +44,8 @@
 | [**Panasonic Lumix**](./SUPPORTED_CAMERAS.md#panasonic-lumix) | 83 | **45** | 38 | 0 | 83 | `UPD` (`encMode=1/2/3`, Raw M4/3) |
 | [**Leica**](./SUPPORTED_CAMERAS.md#leica) | 4 | **3** | 1 | 0 | 4 | Panasonic-OEM `UPD` (`encMode=1`, `.quf`) |
 | [**Fujifilm**](./SUPPORTED_CAMERAS.md#fujifilm) | 55 | **29** | 19 | 7 | 55 | `.DAT` (Type 3/4/5/6/7/8 + `LENGTH=`) |
-| [**Nikon**](./SUPPORTED_CAMERAS.md#nikon) | 33 | **23** | 10 | 0 | 33 | `.bin` (XOR + `nkpack`) |
-| [**All Brands (Full Matrix)**](./SUPPORTED_CAMERAS.md) | **175** | **100** | **68** | **7** | **175** | See [SUPPORTED_CAMERAS.md](./SUPPORTED_CAMERAS.md) for every model & companion repo |
+| [**Nikon**](./SUPPORTED_CAMERAS.md#nikon) | 37 | **23** | 14 | 0 | 37 | `.bin` (XOR + `nkpack`) |
+| [**All Brands (Full Matrix)**](./SUPPORTED_CAMERAS.md) | **179** | **100** | **72** | **7** | **179** | See [SUPPORTED_CAMERAS.md](./SUPPORTED_CAMERAS.md) for every model & companion repo |
 <!-- AUTO:COMPAT_SUMMARY:END -->
 
 ---

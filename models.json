@@ -1913,6 +1913,50 @@
       "repo": "nikon-z7-firmware-tools"
     },
     {
+      "id": "nikon-z8",
+      "brand": "nikon",
+      "group": "gen2-readonly",
+      "model": "Z8",
+      "soc": "EXPEED 7 (AArch64)",
+      "container": "Gen 2 (0x20 digest + XOR + nkpack)",
+      "support": "READ-ONLY",
+      "verification": "CRC-16 Verified (Read-only — NO CFW)",
+      "repo": "nikon-z8-firmware-tools"
+    },
+    {
+      "id": "nikon-z9",
+      "brand": "nikon",
+      "group": "gen2-readonly",
+      "model": "Z9",
+      "soc": "EXPEED 7 (AArch64)",
+      "container": "Gen 2 (0x20 digest + XOR + nkpack)",
+      "support": "READ-ONLY",
+      "verification": "CRC-16 Verified (Read-only — NO CFW)",
+      "repo": "nikon-z9-firmware-tools"
+    },
+    {
+      "id": "nikon-z50",
+      "brand": "nikon",
+      "group": "gen2-readonly",
+      "model": "Z50",
+      "soc": "EXPEED 6 (ARM)",
+      "container": "Gen 2 (0x20 digest + XOR + nkpack)",
+      "support": "READ-ONLY",
+      "verification": "CRC-16 Verified (Read-only — NO CFW)",
+      "repo": "nikon-z50-firmware-tools"
+    },
+    {
+      "id": "nikon-zfc",
+      "brand": "nikon",
+      "group": "gen2-readonly",
+      "model": "Zfc",
+      "soc": "EXPEED 6 (ARM)",
+      "container": "Gen 2 (0x20 digest + XOR + nkpack)",
+      "support": "READ-ONLY",
+      "verification": "CRC-16 Verified (Read-only — NO CFW)",
+      "repo": "nikon-zfc-firmware-tools"
+    },
+    {
       "id": "fujifilm-finepix-f200exr",
       "brand": "fujifilm",
       "group": "cfw-full",

@@ -1,18 +1,18 @@
 <!-- AUTO-GENERATED FILE — DO NOT EDIT MANUALLY. -->
 <!-- Edit models.json and run: node scripts/generate-docs.mjs -->
 
-# Supported Cameras (175 Verified Models)
+# Supported Cameras (179 Verified Models)
 
-> **175 verified camera models** and **175 companion repositories** (with decrypted partitions/streams and Ghidra 12.2 C decompilations), generated automatically from [`models.json`](./models.json).
+> **179 verified camera models** and **179 companion repositories** (with decrypted partitions/streams and Ghidra 12.2 C decompilations), generated automatically from [`models.json`](./models.json).
 
-**Jump to Brand:** [Panasonic Lumix (83)](#panasonic-lumix) · [Leica (4)](#leica) · [Fujifilm (55)](#fujifilm) · [Nikon (33)](#nikon) · [← Back to README](./README.md)
+**Jump to Brand:** [Panasonic Lumix (83)](#panasonic-lumix) · [Leica (4)](#leica) · [Fujifilm (55)](#fujifilm) · [Nikon (37)](#nikon) · [← Back to README](./README.md)
 
 | Brand | Verified Models | CFW-FULL | Read-Only | Plaintext `LENGTH=` | Companion Repos |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | [**Panasonic Lumix**](#panasonic-lumix) | 83 | 45 | 38 | 0 | 83 |
 | [**Leica**](#leica) | 4 | 3 | 1 | 0 | 4 |
 | [**Fujifilm**](#fujifilm) | 55 | 29 | 19 | 7 | 55 |
-| [**Nikon**](#nikon) | 33 | 23 | 10 | 0 | 33 |
+| [**Nikon**](#nikon) | 37 | 23 | 14 | 0 | 37 |
 
 ---
 
@@ -293,7 +293,7 @@ These Bayer-sensor Fujifilm bodies use a multi-section plaintext container with 
 
 ## Nikon
 
-**33 verified models** · 23 `CFW-FULL` · 10 `Read-Only` · 33 companion repos
+**37 verified models** · 23 `CFW-FULL` · 14 `Read-Only` · 37 companion repos
 
 <details open>
 <summary><strong>Nikon DSLR &amp; COOLPIX A — XOR + <code>nkpack</code> Container (23 models — CFW-FULL)</strong></summary>
@@ -329,7 +329,7 @@ All Nikon models below use the XOR-encrypted `nkpack` container format, with ful
 </details>
 
 <details open>
-<summary><strong>Nikon EXPEED 5 / 6 / 7 DSLR &amp; Nikon Z — Gen 2 Container (10 models — READ-ONLY (<code>0x20</code> Digest + <code>0x20</code> Spaces + XOR + <code>nkpack</code>))</strong></summary>
+<summary><strong>Nikon EXPEED 5 / 6 / 7 DSLR &amp; Nikon Z — Gen 2 Container (14 models — READ-ONLY (<code>0x20</code> Digest + <code>0x20</code> Spaces + XOR + <code>nkpack</code>))</strong></summary>
 
 These EXPEED 5/6/7 DSLR and Nikon Z models use the Gen 2 container (`0x20` header digest + `0x20` spaces + 3-table XOR `@0x40`), with full `info` / `decrypt` / `unpack` support and CRC-16 verification (**READ-ONLY — NO CFW**, as `0x00..0x20` header digest is unverified for re-signing).
 
@@ -345,5 +345,9 @@ These EXPEED 5/6/7 DSLR and Nikon Z models use the Gen 2 container (`0x20` heade
 | **Z5** | EXPEED 6 (ARM) | Gen 2 (0x20 digest + XOR + `nkpack`) | `READ-ONLY` | CRC-16 Verified (Read-only — NO CFW) | [nikon-z5-firmware-tools](https://github.com/iampaulc/nikon-z5-firmware-tools) |
 | **Z6** | EXPEED 6 (ARM) | Gen 2 (0x20 digest + XOR + `nkpack`) | `READ-ONLY` | CRC-16 Verified (Read-only — NO CFW) | [nikon-z6-firmware-tools](https://github.com/iampaulc/nikon-z6-firmware-tools) |
 | **Z7** | EXPEED 6 (ARM) | Gen 2 (0x20 digest + XOR + `nkpack`) | `READ-ONLY` | CRC-16 Verified (Read-only — NO CFW) | [nikon-z7-firmware-tools](https://github.com/iampaulc/nikon-z7-firmware-tools) |
+| **Z8** | EXPEED 7 (AArch64) | Gen 2 (0x20 digest + XOR + `nkpack`) | `READ-ONLY` | CRC-16 Verified (Read-only — NO CFW) | [nikon-z8-firmware-tools](https://github.com/iampaulc/nikon-z8-firmware-tools) |
+| **Z9** | EXPEED 7 (AArch64) | Gen 2 (0x20 digest + XOR + `nkpack`) | `READ-ONLY` | CRC-16 Verified (Read-only — NO CFW) | [nikon-z9-firmware-tools](https://github.com/iampaulc/nikon-z9-firmware-tools) |
+| **Z50** | EXPEED 6 (ARM) | Gen 2 (0x20 digest + XOR + `nkpack`) | `READ-ONLY` | CRC-16 Verified (Read-only — NO CFW) | [nikon-z50-firmware-tools](https://github.com/iampaulc/nikon-z50-firmware-tools) |
+| **Zfc** | EXPEED 6 (ARM) | Gen 2 (0x20 digest + XOR + `nkpack`) | `READ-ONLY` | CRC-16 Verified (Read-only — NO CFW) | [nikon-zfc-firmware-tools](https://github.com/iampaulc/nikon-zfc-firmware-tools) |
 
 </details>
