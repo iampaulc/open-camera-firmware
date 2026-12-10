@@ -1,24 +1,24 @@
 <!-- AUTO-GENERATED FILE — DO NOT EDIT MANUALLY. -->
 <!-- Edit models.json and run: node scripts/generate-docs.mjs -->
 
-# Supported Cameras (155 Verified Models)
+# Supported Cameras (165 Verified Models)
 
-> **155 verified camera models** and **155 companion repositories** (with decrypted partitions/streams and Ghidra 12.2 C decompilations), generated automatically from [`models.json`](./models.json).
+> **165 verified camera models** and **165 companion repositories** (with decrypted partitions/streams and Ghidra 12.2 C decompilations), generated automatically from [`models.json`](./models.json).
 
-**Jump to Brand:** [Panasonic Lumix (73)](#panasonic-lumix) · [Leica (4)](#leica) · [Fujifilm (55)](#fujifilm) · [Nikon (23)](#nikon) · [← Back to README](./README.md)
+**Jump to Brand:** [Panasonic Lumix (76)](#panasonic-lumix) · [Leica (4)](#leica) · [Fujifilm (55)](#fujifilm) · [Nikon (30)](#nikon) · [← Back to README](./README.md)
 
 | Brand | Verified Models | CFW-FULL | Read-Only | Plaintext `LENGTH=` | Companion Repos |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| [**Panasonic Lumix**](#panasonic-lumix) | 73 | 45 | 28 | 0 | 73 |
+| [**Panasonic Lumix**](#panasonic-lumix) | 76 | 45 | 31 | 0 | 76 |
 | [**Leica**](#leica) | 4 | 3 | 1 | 0 | 4 |
 | [**Fujifilm**](#fujifilm) | 55 | 29 | 19 | 7 | 55 |
-| [**Nikon**](#nikon) | 23 | 23 | 0 | 0 | 23 |
+| [**Nikon**](#nikon) | 30 | 23 | 7 | 0 | 30 |
 
 ---
 
 ## Panasonic Lumix
 
-**73 verified models** · 45 `CFW-FULL` · 28 `Read-Only` · 73 companion repos
+**76 verified models** · 45 `CFW-FULL` · 31 `Read-Only` · 76 companion repos
 
 <details open>
 <summary><strong>Micro Four Thirds — M4/3 (9 models — <code>encMode=2</code> AES-128-CBC &amp; Raw 34-byte Framed)</strong></summary>
@@ -106,7 +106,7 @@
 </details>
 
 <details open>
-<summary><strong>Partial Support — <code>encMode=3 / hashMode=3</code> Read-Only, NO CFW (28 models — 5-round AES-128-CBC decryption, ECDSA P-256 protected)</strong></summary>
+<summary><strong>Partial Support — <code>encMode=3 / hashMode=3</code> Read-Only, NO CFW (31 models — 5-round AES-128-CBC decryption, ECDSA P-256 protected)</strong></summary>
 
 `open-camera-firmware.mjs` (`info` and `unpack`) verifies the outer CRC-32 (`@0x040`) and parses the unencrypted container header (`"panasonic"` @ `0x200`, 64-byte **ECDSA P-256** signature @ `0x220`, inner `UPD\0` @ `0x2A0`, and 92-byte partition entries @ `0x2EC` containing each partition's 32-byte plaintext `SHA-256` and 16-byte `IV`).
 
@@ -148,6 +148,9 @@ Keys indexed in [`keys.json`](./keys.json) (currently **DMC-GM1**, **DMC-GM5**) 
 | **DC-GF9 / DC-GX800 / DC-GX850** | `GF9__V12.bin` | 23 (4 plain/sparse, 19 encrypted) | Partial (Read-only `info`/`unpack` — NO CFW) | [lumix-gf9-firmware-tools](https://github.com/iampaulc/lumix-gf9-firmware-tools) |
 | **DC-GF10 / DC-GX880** | `GF10AV12.bin` | 23 (4 plain/sparse, 19 encrypted) | Partial (Read-only `info`/`unpack` — NO CFW) | [lumix-gf10-firmware-tools](https://github.com/iampaulc/lumix-gf10-firmware-tools) |
 | **DC-GH5** | `GH5__V28.bin` | 40 (4 plain/sparse, 36 encrypted) | Partial (Read-only `info`/`unpack` — NO CFW) | [lumix-gh5-firmware-tools](https://github.com/iampaulc/lumix-gh5-firmware-tools) |
+| **DC-GH5M2** | `GH5m2V15.bin` | 44 (6 plain/sparse, 38 encrypted) | Partial (Read-only `info`/`unpack` — NO CFW) | [lumix-gh5m2-firmware-tools](https://github.com/iampaulc/lumix-gh5m2-firmware-tools) |
+| **DC-GH5S** | `GH5S_V25.bin` | 47 (9 plain/sparse, 38 encrypted) | Partial (Read-only `info`/`unpack` — NO CFW) | [lumix-gh5s-firmware-tools](https://github.com/iampaulc/lumix-gh5s-firmware-tools) |
+| **DC-GH7** | `GH7__V18.bin` | 55 (12 plain/sparse, 43 encrypted) | Partial (Read-only `info`/`unpack` — NO CFW) | [lumix-gh7-firmware-tools](https://github.com/iampaulc/lumix-gh7-firmware-tools) |
 
 *(Other 2013+ Lumix models in the same `encMode=3` generation — such as **GH3, GH4, LX100, TZ60/ZS40, TZ70/ZS50, FT5, FZ80, FZ300, FZ1000, LX10, TZ100, TZ200**, etc. — share this layout.)*
 
@@ -273,7 +276,7 @@ These Bayer-sensor Fujifilm bodies use a multi-section plaintext container with 
 
 ## Nikon
 
-**23 verified models** · 23 `CFW-FULL` · 23 companion repos
+**30 verified models** · 23 `CFW-FULL` · 7 `Read-Only` · 30 companion repos
 
 <details open>
 <summary><strong>Nikon DSLR &amp; COOLPIX A — XOR + <code>nkpack</code> Container (23 models — CFW-FULL)</strong></summary>
@@ -305,5 +308,22 @@ All Nikon models below use the XOR-encrypted `nkpack` container format, with ful
 | **D810** | EXPEED 4 (ARM) | XOR + `nkpack` | `CFW-FULL` | **100% Bit-for-Bit** | [nikon-d810-firmware-tools](https://github.com/iampaulc/nikon-d810-firmware-tools) |
 | **D810A** | EXPEED 4 (ARM) | XOR + `nkpack` | `CFW-FULL` | **100% Bit-for-Bit** | [nikon-d810a-firmware-tools](https://github.com/iampaulc/nikon-d810a-firmware-tools) |
 | **Df** | EXPEED 3 (FR80) | XOR + `nkpack` | `CFW-FULL` | **100% Bit-for-Bit** | [nikon-df-firmware-tools](https://github.com/iampaulc/nikon-df-firmware-tools) |
+
+</details>
+
+<details open>
+<summary><strong>Nikon EXPEED 5 / 6 / 7 DSLR &amp; Nikon Z — Gen 2 Container (7 models — READ-ONLY (<code>0x20</code> Digest + <code>0x20</code> Spaces + XOR + <code>nkpack</code>))</strong></summary>
+
+These EXPEED 5/6/7 DSLR and Nikon Z models use the Gen 2 container (`0x20` header digest + `0x20` spaces + 3-table XOR `@0x40`), with full `info` / `decrypt` / `unpack` support and CRC-16 verification (**READ-ONLY — NO CFW**, as `0x00..0x20` header digest is unverified for re-signing).
+
+| Model | SoC / CPU | Container | Support Level | Verification | Companion Repo |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **D3400** | EXPEED 4 (ARM) | Gen 2 (0x20 digest + XOR + `nkpack`) | `READ-ONLY` | CRC-16 Verified (Read-only — NO CFW) | [nikon-d3400-firmware-tools](https://github.com/iampaulc/nikon-d3400-firmware-tools) |
+| **D5** | EXPEED 5 (ARM) | Gen 2 (0x20 digest + XOR + `nkpack`) | `READ-ONLY` | CRC-16 Verified (Read-only — NO CFW) | [nikon-d5-firmware-tools](https://github.com/iampaulc/nikon-d5-firmware-tools) |
+| **D500** | EXPEED 5 (ARM) | Gen 2 (0x20 digest + XOR + `nkpack`) | `READ-ONLY` | CRC-16 Verified (Read-only — NO CFW) | [nikon-d500-firmware-tools](https://github.com/iampaulc/nikon-d500-firmware-tools) |
+| **D5600** | EXPEED 4 (ARM) | Gen 2 (0x20 digest + XOR + `nkpack`) | `READ-ONLY` | CRC-16 Verified (Read-only — NO CFW) | [nikon-d5600-firmware-tools](https://github.com/iampaulc/nikon-d5600-firmware-tools) |
+| **D7500** | EXPEED 5 (ARM) | Gen 2 (0x20 digest + XOR + `nkpack`) | `READ-ONLY` | CRC-16 Verified (Read-only — NO CFW) | [nikon-d7500-firmware-tools](https://github.com/iampaulc/nikon-d7500-firmware-tools) |
+| **D780** | EXPEED 6 (ARM) | Gen 2 (0x20 digest + XOR + `nkpack`) | `READ-ONLY` | CRC-16 Verified (Read-only — NO CFW) | [nikon-d780-firmware-tools](https://github.com/iampaulc/nikon-d780-firmware-tools) |
+| **D850** | EXPEED 5 (ARM) | Gen 2 (0x20 digest + XOR + `nkpack`) | `READ-ONLY` | CRC-16 Verified (Read-only — NO CFW) | [nikon-d850-firmware-tools](https://github.com/iampaulc/nikon-d850-firmware-tools) |
 
 </details>

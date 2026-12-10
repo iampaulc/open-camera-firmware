@@ -263,6 +263,22 @@ const GROUPS = {
         formatRepo(m.repo, owner),
       ],
     },
+    {
+      id: 'gen2-readonly',
+      title: 'Nikon EXPEED 5 / 6 / 7 DSLR &amp; Nikon Z — Gen 2 Container',
+      subtitle: 'READ-ONLY (<code>0x20</code> Digest + <code>0x20</code> Spaces + XOR + <code>nkpack</code>)',
+      intro: 'These EXPEED 5/6/7 DSLR and Nikon Z models use the Gen 2 container (`0x20` header digest + `0x20` spaces + 3-table XOR `@0x40`), with full `info` / `decrypt` / `unpack` support and CRC-16 verification (**READ-ONLY — NO CFW**, as `0x00..0x20` header digest is unverified for re-signing).',
+      columns: ['Model', 'SoC / CPU', 'Container', 'Support Level', 'Verification', 'Companion Repo'],
+      align: [':---', ':---', ':---', ':---', ':---', ':---'],
+      renderRow: (m, owner) => [
+        formatModelName(m),
+        m.soc,
+        formatContainer(m.container),
+        `\`${m.support}\``,
+        m.verification,
+        formatRepo(m.repo, owner),
+      ],
+    },
   ],
 };
 

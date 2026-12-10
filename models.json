@@ -1803,6 +1803,83 @@
       "repo": "nikon-df-firmware-tools"
     },
     {
+      "id": "nikon-d3400",
+      "brand": "nikon",
+      "group": "gen2-readonly",
+      "model": "D3400",
+      "soc": "EXPEED 4 (ARM)",
+      "container": "Gen 2 (0x20 digest + XOR + nkpack)",
+      "support": "READ-ONLY",
+      "verification": "CRC-16 Verified (Read-only — NO CFW)",
+      "repo": "nikon-d3400-firmware-tools"
+    },
+    {
+      "id": "nikon-d5",
+      "brand": "nikon",
+      "group": "gen2-readonly",
+      "model": "D5",
+      "soc": "EXPEED 5 (ARM)",
+      "container": "Gen 2 (0x20 digest + XOR + nkpack)",
+      "support": "READ-ONLY",
+      "verification": "CRC-16 Verified (Read-only — NO CFW)",
+      "repo": "nikon-d5-firmware-tools"
+    },
+    {
+      "id": "nikon-d500",
+      "brand": "nikon",
+      "group": "gen2-readonly",
+      "model": "D500",
+      "soc": "EXPEED 5 (ARM)",
+      "container": "Gen 2 (0x20 digest + XOR + nkpack)",
+      "support": "READ-ONLY",
+      "verification": "CRC-16 Verified (Read-only — NO CFW)",
+      "repo": "nikon-d500-firmware-tools"
+    },
+    {
+      "id": "nikon-d5600",
+      "brand": "nikon",
+      "group": "gen2-readonly",
+      "model": "D5600",
+      "soc": "EXPEED 4 (ARM)",
+      "container": "Gen 2 (0x20 digest + XOR + nkpack)",
+      "support": "READ-ONLY",
+      "verification": "CRC-16 Verified (Read-only — NO CFW)",
+      "repo": "nikon-d5600-firmware-tools"
+    },
+    {
+      "id": "nikon-d7500",
+      "brand": "nikon",
+      "group": "gen2-readonly",
+      "model": "D7500",
+      "soc": "EXPEED 5 (ARM)",
+      "container": "Gen 2 (0x20 digest + XOR + nkpack)",
+      "support": "READ-ONLY",
+      "verification": "CRC-16 Verified (Read-only — NO CFW)",
+      "repo": "nikon-d7500-firmware-tools"
+    },
+    {
+      "id": "nikon-d780",
+      "brand": "nikon",
+      "group": "gen2-readonly",
+      "model": "D780",
+      "soc": "EXPEED 6 (ARM)",
+      "container": "Gen 2 (0x20 digest + XOR + nkpack)",
+      "support": "READ-ONLY",
+      "verification": "CRC-16 Verified (Read-only — NO CFW)",
+      "repo": "nikon-d780-firmware-tools"
+    },
+    {
+      "id": "nikon-d850",
+      "brand": "nikon",
+      "group": "gen2-readonly",
+      "model": "D850",
+      "soc": "EXPEED 5 (ARM)",
+      "container": "Gen 2 (0x20 digest + XOR + nkpack)",
+      "support": "READ-ONLY",
+      "verification": "CRC-16 Verified (Read-only — NO CFW)",
+      "repo": "nikon-d850-firmware-tools"
+    },
+    {
       "id": "fujifilm-finepix-f200exr",
       "brand": "fujifilm",
       "group": "cfw-full",
@@ -2078,6 +2155,45 @@
       "support": "READ-ONLY",
       "verification": "Partial (Read-only `info`/`unpack` — NO CFW)",
       "repo": "lumix-gh5-firmware-tools"
+    },
+    {
+      "id": "lumix-dc-gh5m2",
+      "brand": "lumix",
+      "group": "encmode3",
+      "model": "DC-GH5M2",
+      "firmware": [
+        "GH5m2V15.bin"
+      ],
+      "partitions": "44 (6 plain/sparse, 38 encrypted)",
+      "support": "READ-ONLY",
+      "verification": "Partial (Read-only `info`/`unpack` — NO CFW)",
+      "repo": "lumix-gh5m2-firmware-tools"
+    },
+    {
+      "id": "lumix-dc-gh5s",
+      "brand": "lumix",
+      "group": "encmode3",
+      "model": "DC-GH5S",
+      "firmware": [
+        "GH5S_V25.bin"
+      ],
+      "partitions": "47 (9 plain/sparse, 38 encrypted)",
+      "support": "READ-ONLY",
+      "verification": "Partial (Read-only `info`/`unpack` — NO CFW)",
+      "repo": "lumix-gh5s-firmware-tools"
+    },
+    {
+      "id": "lumix-dc-gh7",
+      "brand": "lumix",
+      "group": "encmode3",
+      "model": "DC-GH7",
+      "firmware": [
+        "GH7__V18.bin"
+      ],
+      "partitions": "55 (12 plain/sparse, 43 encrypted)",
+      "support": "READ-ONLY",
+      "verification": "Partial (Read-only `info`/`unpack` — NO CFW)",
+      "repo": "lumix-gh7-firmware-tools"
     }
   ]
 }
