@@ -2503,6 +2503,105 @@
       "support": "READ-ONLY",
       "verification": "Plaintext raw flash",
       "repo": "lumix-ls5-firmware-tools"
+    },
+    {
+      "id": "nikon-d6",
+      "brand": "nikon",
+      "group": "gen2-readonly",
+      "model": "D6",
+      "soc": "EXPEED 6 (ARM)",
+      "container": "Gen 2 (0x20 digest + XOR + nkpack)",
+      "support": "READ-ONLY",
+      "verification": "CRC-16 Verified (Read-only — NO CFW)",
+      "repo": "nikon-d6-firmware-tools"
+    },
+    {
+      "id": "nikon-z7ii",
+      "brand": "nikon",
+      "group": "gen2-readonly",
+      "model": "Z7 II",
+      "soc": "EXPEED 6 (ARM)",
+      "container": "Gen 2 (0x20 digest + XOR + nkpack)",
+      "support": "READ-ONLY",
+      "verification": "CRC-16 Verified (Read-only — NO CFW)",
+      "repo": "nikon-z7ii-firmware-tools"
+    },
+    {
+      "id": "nikon-1-aw1",
+      "brand": "nikon",
+      "group": "nkpack",
+      "model": "1 AW1",
+      "soc": "EXPEED 3A (ARM)",
+      "container": "Nikon 1 (0x20 spaces + N1 XOR + nkpack)",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "nikon-1-aw1-firmware-tools"
+    },
+    {
+      "id": "nikon-1-j1",
+      "brand": "nikon",
+      "group": "nkpack",
+      "model": "1 J1",
+      "soc": "EXPEED 3 (ARM)",
+      "container": "Nikon 1 (0x20 spaces + N1 XOR + nkpack)",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "nikon-1-j1-firmware-tools"
+    },
+    {
+      "id": "nikon-1-j2",
+      "brand": "nikon",
+      "group": "nkpack",
+      "model": "1 J2",
+      "soc": "EXPEED 3 (ARM)",
+      "container": "Nikon 1 (0x20 spaces + N1 XOR + nkpack)",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "nikon-1-j2-firmware-tools"
+    },
+    {
+      "id": "nikon-1-j3",
+      "brand": "nikon",
+      "group": "nkpack",
+      "model": "1 J3",
+      "soc": "EXPEED 3A (ARM)",
+      "container": "Nikon 1 (0x20 spaces + N1 XOR + nkpack)",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "nikon-1-j3-firmware-tools"
+    },
+    {
+      "id": "nikon-1-j5",
+      "brand": "nikon",
+      "group": "nkpack",
+      "model": "1 J5",
+      "soc": "EXPEED 5A (ARM)",
+      "container": "Nikon 1 (0x20 spaces + N1 XOR + nkpack)",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "nikon-1-j5-firmware-tools"
+    },
+    {
+      "id": "nikon-1-v2",
+      "brand": "nikon",
+      "group": "nkpack",
+      "model": "1 V2",
+      "soc": "EXPEED 3A (ARM)",
+      "container": "Nikon 1 (0x20 spaces + N1 XOR + nkpack)",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "nikon-1-v2-firmware-tools"
+    },
+    {
+      "id": "nikon-1-v3",
+      "brand": "nikon",
+      "group": "nkpack",
+      "model": "1 V3",
+      "soc": "EXPEED 4A (ARM)",
+      "container": "Nikon 1 (0x20 spaces + N1 XOR + nkpack)",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "nikon-1-v3-firmware-tools"
     }
   ]
 }
