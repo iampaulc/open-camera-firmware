@@ -1,15 +1,15 @@
 <!-- AUTO-GENERATED FILE — DO NOT EDIT MANUALLY. -->
 <!-- Edit models.json and run: node scripts/generate-docs.mjs -->
 
-# Supported Cameras (200 Verified Models)
+# Supported Cameras (210 Verified Models)
 
-> **200 verified camera models** and **200 companion repositories** (with decrypted partitions/streams and Ghidra 12.2 C decompilations), generated automatically from [`models.json`](./models.json).
+> **210 verified camera models** and **210 companion repositories** (with decrypted partitions/streams and Ghidra 12.2 C decompilations), generated automatically from [`models.json`](./models.json).
 
-**Jump to Brand:** [Panasonic Lumix (94)](#panasonic-lumix) · [Leica (4)](#leica) · [Fujifilm (55)](#fujifilm) · [Nikon (47)](#nikon) · [← Back to README](./README.md)
+**Jump to Brand:** [Panasonic Lumix (104)](#panasonic-lumix) · [Leica (4)](#leica) · [Fujifilm (55)](#fujifilm) · [Nikon (47)](#nikon) · [← Back to README](./README.md)
 
 | Brand | Verified Models | CFW-FULL | Read-Only | Plaintext `LENGTH=` | Companion Repos |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| [**Panasonic Lumix**](#panasonic-lumix) | 94 | 45 | 49 | 0 | 94 |
+| [**Panasonic Lumix**](#panasonic-lumix) | 104 | 45 | 59 | 0 | 104 |
 | [**Leica**](#leica) | 4 | 3 | 1 | 0 | 4 |
 | [**Fujifilm**](#fujifilm) | 55 | 29 | 19 | 7 | 55 |
 | [**Nikon**](#nikon) | 47 | 30 | 17 | 0 | 47 |
@@ -18,7 +18,7 @@
 
 ## Panasonic Lumix
 
-**94 verified models** · 45 `CFW-FULL` · 49 `Read-Only` · 94 companion repos
+**104 verified models** · 45 `CFW-FULL` · 59 `Read-Only` · 104 companion repos
 
 <details open>
 <summary><strong>Micro Four Thirds — M4/3 (9 models — <code>encMode=2</code> AES-128-CBC &amp; Raw 34-byte Framed)</strong></summary>
@@ -38,7 +38,7 @@
 </details>
 
 <details open>
-<summary><strong>Travel Zoom — TZ / ZS Series (9 models — <code>encMode=1</code> MT19937)</strong></summary>
+<summary><strong>Travel Zoom — TZ / ZS Series (18 models — <code>encMode=1</code> MT19937)</strong></summary>
 
 | Model | SoC / CPU | Firmware Tested | Partitions | SDRAM VMA (auto) | Roundtrip SHA-256 | Companion Repo |
 | :--- | :--- | :--- | :---: | :--- | :--- | :--- |
@@ -51,6 +51,15 @@
 | **DMC-TZ65** | Venus Engine IV (MN103S) | `TZ65_110.bin` | 9 | `0x77900000` | **100% Bit-for-Bit** | [lumix-tz65-firmware-tools](https://github.com/iampaulc/lumix-tz65-firmware-tools) |
 | **DMC-TZ22** | Venus Engine FHD (MN103S) | `TZ20_V12.bin` | 17 | `0x7b600000` | **100% Bit-for-Bit** | [lumix-tz22-firmware-tools](https://github.com/iampaulc/lumix-tz22-firmware-tools) |
 | **DMC-TZ100** | Venus Engine (MN103S / ARM) | — | undefined | — | **Partial (Read-only `info`/`unpack` — NO CFW)** | [lumix-tz100-firmware-tools](https://github.com/iampaulc/lumix-tz100-firmware-tools) |
+| **DMC-TZ200** | Venus Engine (MN103S / ARM) | — | undefined | — | **Partial (Read-only `info`/`unpack` — NO CFW)** | [lumix-tz200-firmware-tools](https://github.com/iampaulc/lumix-tz200-firmware-tools) |
+| **DMC-TZ27** | Venus Engine (MN103S / ARM) | — | undefined | — | **Partial (Read-only `info`/`unpack` — NO CFW)** | [lumix-tz27-firmware-tools](https://github.com/iampaulc/lumix-tz27-firmware-tools) |
+| **DMC-TZ30** | Venus Engine (MN103S / ARM) | — | undefined | — | **Partial (Read-only `info`/`unpack` — NO CFW)** | [lumix-tz30-firmware-tools](https://github.com/iampaulc/lumix-tz30-firmware-tools) |
+| **DMC-TZ37** | Venus Engine (MN103S / ARM) | — | undefined | — | **Partial (Read-only `info`/`unpack` — NO CFW)** | [lumix-tz37-firmware-tools](https://github.com/iampaulc/lumix-tz37-firmware-tools) |
+| **DMC-TZ4** | Venus Engine (MN103S / ARM) | — | undefined | — | **Plaintext non-UPD** | [lumix-tz4-firmware-tools](https://github.com/iampaulc/lumix-tz4-firmware-tools) |
+| **DMC-TZ90** | Venus Engine (MN103S / ARM) | — | undefined | — | **Partial (Read-only `info`/`unpack` — NO CFW)** | [lumix-tz90-firmware-tools](https://github.com/iampaulc/lumix-tz90-firmware-tools) |
+| **DMC-TZ95** | Venus Engine (MN103S / ARM) | — | undefined | — | **Partial (Read-only `info`/`unpack` — NO CFW)** | [lumix-tz95-firmware-tools](https://github.com/iampaulc/lumix-tz95-firmware-tools) |
+| **DMC-TZ95D** | Venus Engine (MN103S / ARM) | — | undefined | — | **Partial (Read-only `info`/`unpack` — NO CFW)** | [lumix-tz95d-firmware-tools](https://github.com/iampaulc/lumix-tz95d-firmware-tools) |
+| **DMC-TZ99** | Venus Engine (MN103S / ARM) | — | undefined | — | **Partial (Read-only `info`/`unpack` — NO CFW)** | [lumix-tz99-firmware-tools](https://github.com/iampaulc/lumix-tz99-firmware-tools) |
 
 </details>
 
@@ -174,7 +183,7 @@ If you own an `encMode=3` camera (or donor board) and can pull a raw **SPI NOR f
 </details>
 
 <details open>
-<summary><strong>Non-UPD / OEM Plaintext Firmware (Read-Only) (4 models — Sanyo/Xacti MIPS32 Raw Flash &amp; Pre-UPD Plaintext Images)</strong></summary>
+<summary><strong>Non-UPD / OEM Plaintext Firmware (Read-Only) (5 models — Sanyo/Xacti MIPS32 Raw Flash &amp; Pre-UPD Plaintext Images)</strong></summary>
 
 These Lumix compact/bridge models use plaintext OEM firmware images (e.g. Sanyo/Xacti MIPS32 raw flash `.elf`/`firmware.bin`) rather than the Panasonic `UPD\0` container, and are directly readable for Ghidra reverse engineering.
 
@@ -184,6 +193,7 @@ These Lumix compact/bridge models use plaintext OEM firmware images (e.g. Sanyo/
 | **DMC-SZ8** | Sanyo/Xacti (MIPS32) | `firmware.bin` | `READ-ONLY` | Plaintext raw flash (6,133 Ghidra funcs) | [lumix-sz8-firmware-tools](https://github.com/iampaulc/lumix-sz8-firmware-tools) |
 | **DMC-SZ10** | Sanyo/Xacti (MIPS32) | `CK36400.elf` | `READ-ONLY` | Plaintext raw flash (5,838 Ghidra funcs) | [lumix-sz10-firmware-tools](https://github.com/iampaulc/lumix-sz10-firmware-tools) |
 | **DMC-LS5** | Sanyo/Xacti (MIPS32) | `PDCE570a.elf` | `READ-ONLY` | Plaintext raw flash | [lumix-ls5-firmware-tools](https://github.com/iampaulc/lumix-ls5-firmware-tools) |
+| **DMC-TZ55** | Sanyo/Xacti (MIPS32) | — | `READ-ONLY` | Plaintext raw flash | [lumix-tz55-firmware-tools](https://github.com/iampaulc/lumix-tz55-firmware-tools) |
 
 </details>
 

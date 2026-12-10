@@ -2612,6 +2612,106 @@
       "support": "READ-ONLY",
       "verification": "Partial (Read-only `info`/`unpack` — NO CFW)",
       "repo": "lumix-tz100-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-tz200",
+      "brand": "lumix",
+      "group": "tz",
+      "model": "DMC-TZ200",
+      "soc": "Venus Engine (MN103S / ARM)",
+      "support": "READ-ONLY",
+      "verification": "Partial (Read-only `info`/`unpack` — NO CFW)",
+      "repo": "lumix-tz200-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-tz27",
+      "brand": "lumix",
+      "group": "tz",
+      "model": "DMC-TZ27",
+      "soc": "Venus Engine (MN103S / ARM)",
+      "support": "READ-ONLY",
+      "verification": "Partial (Read-only `info`/`unpack` — NO CFW)",
+      "repo": "lumix-tz27-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-tz30",
+      "brand": "lumix",
+      "group": "tz",
+      "model": "DMC-TZ30",
+      "soc": "Venus Engine (MN103S / ARM)",
+      "support": "READ-ONLY",
+      "verification": "Partial (Read-only `info`/`unpack` — NO CFW)",
+      "repo": "lumix-tz30-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-tz37",
+      "brand": "lumix",
+      "group": "tz",
+      "model": "DMC-TZ37",
+      "soc": "Venus Engine (MN103S / ARM)",
+      "support": "READ-ONLY",
+      "verification": "Partial (Read-only `info`/`unpack` — NO CFW)",
+      "repo": "lumix-tz37-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-tz4",
+      "brand": "lumix",
+      "group": "tz",
+      "model": "DMC-TZ4",
+      "soc": "Venus Engine (MN103S / ARM)",
+      "support": "READ-ONLY",
+      "verification": "Plaintext non-UPD",
+      "repo": "lumix-tz4-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-tz55",
+      "brand": "lumix",
+      "group": "oem-non-upd",
+      "model": "DMC-TZ55",
+      "soc": "Sanyo/Xacti (MIPS32)",
+      "support": "READ-ONLY",
+      "verification": "Plaintext raw flash",
+      "repo": "lumix-tz55-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-tz90",
+      "brand": "lumix",
+      "group": "tz",
+      "model": "DMC-TZ90",
+      "soc": "Venus Engine (MN103S / ARM)",
+      "support": "READ-ONLY",
+      "verification": "Partial (Read-only `info`/`unpack` — NO CFW)",
+      "repo": "lumix-tz90-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-tz95",
+      "brand": "lumix",
+      "group": "tz",
+      "model": "DMC-TZ95",
+      "soc": "Venus Engine (MN103S / ARM)",
+      "support": "READ-ONLY",
+      "verification": "Partial (Read-only `info`/`unpack` — NO CFW)",
+      "repo": "lumix-tz95-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-tz95d",
+      "brand": "lumix",
+      "group": "tz",
+      "model": "DMC-TZ95D",
+      "soc": "Venus Engine (MN103S / ARM)",
+      "support": "READ-ONLY",
+      "verification": "Partial (Read-only `info`/`unpack` — NO CFW)",
+      "repo": "lumix-tz95d-firmware-tools"
+    },
+    {
+      "id": "lumix-dmc-tz99",
+      "brand": "lumix",
+      "group": "tz",
+      "model": "DMC-TZ99",
+      "soc": "Venus Engine (MN103S / ARM)",
+      "support": "READ-ONLY",
+      "verification": "Partial (Read-only `info`/`unpack` — NO CFW)",
+      "repo": "lumix-tz99-firmware-tools"
     }
   ]
 }
