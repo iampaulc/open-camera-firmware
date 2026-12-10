@@ -1,15 +1,15 @@
 <!-- AUTO-GENERATED FILE — DO NOT EDIT MANUALLY. -->
 <!-- Edit models.json and run: node scripts/generate-docs.mjs -->
 
-# Supported Cameras (210 Verified Models)
+# Supported Cameras (211 Verified Models)
 
-> **210 verified camera models** and **210 companion repositories** (with decrypted partitions/streams and Ghidra 12.2 C decompilations), generated automatically from [`models.json`](./models.json).
+> **211 verified camera models** and **211 companion repositories** (with decrypted partitions/streams and Ghidra 12.2 C decompilations), generated automatically from [`models.json`](./models.json).
 
-**Jump to Brand:** [Panasonic Lumix (104)](#panasonic-lumix) · [Leica (4)](#leica) · [Fujifilm (55)](#fujifilm) · [Nikon (47)](#nikon) · [← Back to README](./README.md)
+**Jump to Brand:** [Panasonic Lumix (105)](#panasonic-lumix) · [Leica (4)](#leica) · [Fujifilm (55)](#fujifilm) · [Nikon (47)](#nikon) · [← Back to README](./README.md)
 
 | Brand | Verified Models | CFW-FULL | Read-Only | Plaintext `LENGTH=` | Companion Repos |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| [**Panasonic Lumix**](#panasonic-lumix) | 104 | 45 | 59 | 0 | 104 |
+| [**Panasonic Lumix**](#panasonic-lumix) | 105 | 45 | 60 | 0 | 105 |
 | [**Leica**](#leica) | 4 | 3 | 1 | 0 | 4 |
 | [**Fujifilm**](#fujifilm) | 55 | 29 | 19 | 7 | 55 |
 | [**Nikon**](#nikon) | 47 | 30 | 17 | 0 | 47 |
@@ -18,7 +18,7 @@
 
 ## Panasonic Lumix
 
-**104 verified models** · 45 `CFW-FULL` · 59 `Read-Only` · 104 companion repos
+**105 verified models** · 45 `CFW-FULL` · 60 `Read-Only` · 105 companion repos
 
 <details open>
 <summary><strong>Micro Four Thirds — M4/3 (9 models — <code>encMode=2</code> AES-128-CBC &amp; Raw 34-byte Framed)</strong></summary>
@@ -183,7 +183,7 @@ If you own an `encMode=3` camera (or donor board) and can pull a raw **SPI NOR f
 </details>
 
 <details open>
-<summary><strong>Non-UPD / OEM Plaintext Firmware (Read-Only) (5 models — Sanyo/Xacti MIPS32 Raw Flash &amp; Pre-UPD Plaintext Images)</strong></summary>
+<summary><strong>Non-UPD / OEM Plaintext Firmware (Read-Only) (6 models — Sanyo/Xacti MIPS32 Raw Flash &amp; Pre-UPD Plaintext Images)</strong></summary>
 
 These Lumix compact/bridge models use plaintext OEM firmware images (e.g. Sanyo/Xacti MIPS32 raw flash `.elf`/`firmware.bin`) rather than the Panasonic `UPD\0` container, and are directly readable for Ghidra reverse engineering.
 
@@ -194,6 +194,7 @@ These Lumix compact/bridge models use plaintext OEM firmware images (e.g. Sanyo/
 | **DMC-SZ10** | Sanyo/Xacti (MIPS32) | `CK36400.elf` | `READ-ONLY` | Plaintext raw flash (5,838 Ghidra funcs) | [lumix-sz10-firmware-tools](https://github.com/iampaulc/lumix-sz10-firmware-tools) |
 | **DMC-LS5** | Sanyo/Xacti (MIPS32) | `PDCE570a.elf` | `READ-ONLY` | Plaintext raw flash | [lumix-ls5-firmware-tools](https://github.com/iampaulc/lumix-ls5-firmware-tools) |
 | **DMC-TZ55** | Sanyo/Xacti (MIPS32) | — | `READ-ONLY` | Plaintext raw flash | [lumix-tz55-firmware-tools](https://github.com/iampaulc/lumix-tz55-firmware-tools) |
+| **DMC-XS1** | Sanyo/Xacti (MIPS32) | — | `READ-ONLY` | Plaintext raw flash | [lumix-xs1-firmware-tools](https://github.com/iampaulc/lumix-xs1-firmware-tools) |
 
 </details>
 
