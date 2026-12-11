@@ -2722,6 +2722,17 @@
       "support": "READ-ONLY",
       "verification": "Plaintext raw flash",
       "repo": "lumix-xs1-firmware-tools"
+    },
+    {
+      "id": "nikon-1-v1",
+      "brand": "nikon",
+      "group": "nkpack",
+      "model": "1 V1",
+      "soc": "EXPEED 3 (ARM)",
+      "container": "Nikon 1 (0x20 spaces + N1 XOR + nkpack)",
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit",
+      "repo": "nikon-1-v1-firmware-tools"
     }
   ]
 }

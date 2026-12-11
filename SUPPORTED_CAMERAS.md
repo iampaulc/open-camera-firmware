@@ -1,18 +1,18 @@
 <!-- AUTO-GENERATED FILE — DO NOT EDIT MANUALLY. -->
 <!-- Edit models.json and run: node scripts/generate-docs.mjs -->
 
-# Supported Cameras (211 Verified Models)
+# Supported Cameras (212 Verified Models)
 
-> **211 verified camera models** and **211 companion repositories** (with decrypted partitions/streams and Ghidra 12.2 C decompilations), generated automatically from [`models.json`](./models.json).
+> **212 verified camera models** and **212 companion repositories** (with decrypted partitions/streams and Ghidra 12.2 C decompilations), generated automatically from [`models.json`](./models.json).
 
-**Jump to Brand:** [Panasonic Lumix (105)](#panasonic-lumix) · [Leica (4)](#leica) · [Fujifilm (55)](#fujifilm) · [Nikon (47)](#nikon) · [← Back to README](./README.md)
+**Jump to Brand:** [Panasonic Lumix (105)](#panasonic-lumix) · [Leica (4)](#leica) · [Fujifilm (55)](#fujifilm) · [Nikon (48)](#nikon) · [← Back to README](./README.md)
 
 | Brand | Verified Models | CFW-FULL | Read-Only | Plaintext `LENGTH=` | Companion Repos |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | [**Panasonic Lumix**](#panasonic-lumix) | 105 | 45 | 60 | 0 | 105 |
 | [**Leica**](#leica) | 4 | 3 | 1 | 0 | 4 |
 | [**Fujifilm**](#fujifilm) | 55 | 29 | 19 | 7 | 55 |
-| [**Nikon**](#nikon) | 47 | 30 | 17 | 0 | 47 |
+| [**Nikon**](#nikon) | 48 | 31 | 17 | 0 | 48 |
 
 ---
 
@@ -315,10 +315,10 @@ These Bayer-sensor Fujifilm bodies use a multi-section plaintext container with 
 
 ## Nikon
 
-**47 verified models** · 30 `CFW-FULL` · 17 `Read-Only` · 47 companion repos
+**48 verified models** · 31 `CFW-FULL` · 17 `Read-Only` · 48 companion repos
 
 <details open>
-<summary><strong>Nikon DSLR &amp; COOLPIX A — XOR + <code>nkpack</code> Container (30 models — CFW-FULL)</strong></summary>
+<summary><strong>Nikon DSLR &amp; COOLPIX A — XOR + <code>nkpack</code> Container (31 models — CFW-FULL)</strong></summary>
 
 All Nikon models below use the XOR-encrypted `nkpack` container format, with full `info` / `decrypt` / `unpack` / `repack` / `encrypt` support and **100% Bit-for-Bit** roundtrip verification.
 
@@ -354,6 +354,7 @@ All Nikon models below use the XOR-encrypted `nkpack` container format, with ful
 | **1 J5** | EXPEED 5A (ARM) | Nikon 1 (0x20 spaces + N1 XOR + `nkpack`) | `CFW-FULL` | **100% Bit-for-Bit** | [nikon-1-j5-firmware-tools](https://github.com/iampaulc/nikon-1-j5-firmware-tools) |
 | **1 V2** | EXPEED 3A (ARM) | Nikon 1 (0x20 spaces + N1 XOR + `nkpack`) | `CFW-FULL` | **100% Bit-for-Bit** | [nikon-1-v2-firmware-tools](https://github.com/iampaulc/nikon-1-v2-firmware-tools) |
 | **1 V3** | EXPEED 4A (ARM) | Nikon 1 (0x20 spaces + N1 XOR + `nkpack`) | `CFW-FULL` | **100% Bit-for-Bit** | [nikon-1-v3-firmware-tools](https://github.com/iampaulc/nikon-1-v3-firmware-tools) |
+| **1 V1** | EXPEED 3 (ARM) | Nikon 1 (0x20 spaces + N1 XOR + `nkpack`) | `CFW-FULL` | **100% Bit-for-Bit** | [nikon-1-v1-firmware-tools](https://github.com/iampaulc/nikon-1-v1-firmware-tools) |
 
 </details>
 
