@@ -2119,12 +2119,13 @@
       "brand": "lumix",
       "group": "encmode3",
       "model": "DMC-G80 / DMC-G81 / DMC-G85",
+      "note": "ARMv7, MC361",
       "firmware": [
         "G80__V16.bin"
       ],
-      "partitions": "24 (4 plain/sparse, 20 encrypted)",
+      "partitions": "24 (4 plain/sparse, 20 encrypted, decrypted via `keys.json`)",
       "support": "READ-ONLY",
-      "verification": "Partial (Read-only `info`/`unpack` — NO CFW)",
+      "verification": "Read-only (`info`/`unpack`, 20/20 SHA-256 verified — NO CFW)",
       "repo": "lumix-g80-firmware-tools"
     },
     {
