@@ -1,6 +1,6 @@
 # open-camera-firmware
 
-**Modular, zero-dependency reverse-engineering & modding toolkit for Panasonic Lumix, Leica (Venus Engine `UPD` / `.quf`), Fujifilm (`.DAT`), and Nikon (`.bin` XOR/`nkpack`) camera firmwares.**
+**Modular, zero-dependency reverse-engineering & modding toolkit for Panasonic Lumix, Leica (Venus Engine `UPD` / `.quf`), Fujifilm (`.DAT`), Nikon (`.bin` XOR/`nkpack` + Gen 2), and Canon (`.FIR`) camera firmwares.**
 
 <!-- AUTO:STATS:START -->
 | Verified Cameras | Support Breakdown | Companion Repos | Decompiled C Functions | Brands & Formats Supported |
@@ -23,9 +23,9 @@
 | Term | Meaning |
 | :--- | :--- |
 | **CFW-FULL** | **Custom Firmware — Full Support.** You can unpack, decrypt, modify, re-encrypt/repack, and **flash** a modified firmware onto the camera (no blocking cryptographic signature). |
-| **Read-Only (NO CFW)** | **Research &amp; Decompilation Only.** You can inspect, unpack, and decompile the firmware in Ghidra, but **cannot flash** modified builds because the camera's bootloader enforces a cryptographic signature (**ECDSA P-256** or **XP5 Setup Envelope**) whose private key is held only by the manufacturer. |
+| **Read-Only (NO CFW)** | **Research &amp; Decompilation Only.** You can inspect, unpack, and decompile the firmware in Ghidra, but **cannot flash** modified builds because the camera's bootloader enforces a cryptographic signature (**ECDSA P-256**, **XP5 Setup Envelope**, or **HMAC-SHA1**) whose private key is held only by the manufacturer. |
 | **Plaintext `LENGTH=`** | Unencrypted multi-section Fujifilm `.DAT` container (entry-level Bayer bodies) with ASCII `LENGTH=` / `CHECKSUM=` headers and 32-bit byte-sum verification. |
-| **`UPD` (`encMode=1/2/3`)** | Panasonic/Leica update container format. `encMode=1` = MT19937 XOR stream (CFW-FULL); `encMode=2` = AES-128-CBC with known key (CFW-FULL); `encMode=3` = 5-round AES-128-CBC (user `--key` required) + ECDSA P-256 signature (Read-Only). |
+| **`UPD` (`encMode=1/2/3`)** | Panasonic/Leica update container format. `encMode=1` = MT19937 XOR stream (CFW-FULL); `encMode=2` = AES-128-CBC with known key (CFW-FULL); `encMode=3` = 5-round AES-128-CBC (auto-lookup via `keys.json` for indexed models, or user `--key`) + ECDSA P-256 signature (Read-Only). |
 | **Method-4 LZSS** | Fujifilm's bit-packed LZSS compression used inside Type 4/5/6/7/8 `.DAT` firmware streams (decompressed and surgically re-compressed by `brands/fujifilm.mjs`). |
 | **SDRAM VMA** | Virtual Memory Address where the camera's bootloader loads the firmware into RAM — auto-detected by the toolkit so Ghidra resolves all function pointers and strings accurately. |
 | **Roundtrip SHA-256** | **100% Bit-for-Bit** proof that unpacking and repacking an unmodified official firmware reproduces the exact same SHA-256 hash as the original file. |
@@ -54,13 +54,15 @@
 ## Modular Architecture
 
 ```text
-open-camera-firmware.mjs   # Main CLI entry point (auto-detects Leica -> Lumix -> Fujifilm -> Nikon)
+open-camera-firmware.mjs   # Main CLI entry point (auto-detects Leica -> Lumix -> Fujifilm -> Nikon -> Canon)
 lib/utils.mjs              # Shared crypto, entropy, and CLI helpers
+keys.json                  # Indexed model keys (Lumix encMode=1/3, Nikon Gen 2 K8)
 brands/
 ├── lumix.mjs              # Panasonic Lumix UPD (encMode=1/2/3 + Legacy M4/3)
 ├── leica.mjs              # Leica Panasonic-OEM UPD (D-LUX, V-LUX, C-LUX) & .quf (XOR 0xFF UPD, e.g. Leica Q)
 ├── fujifilm.mjs           # Fujifilm .DAT (Type 4/5/6/7/8, XOR 0xFF, Method-4 LZSS, Type-6 ~sum, ASCII LENGTH=)
-└── nikon.mjs              # Nikon .bin (XOR + nkpack container)
+├── nikon.mjs              # Nikon .bin (XOR + nkpack, Gen 2 SHA-1 || K8 round-trip for EXPEED 4/5)
+└── canon.mjs              # Canon EOS .FIR (0x120 header, ~sum32 verification, HMAC-SHA1, read-only)
 models.json                # Single source of truth for all verified camera models & companion repos
 scripts/generate-docs.mjs  # Validates models.json & regenerates README stats + SUPPORTED_CAMERAS.md
 ```
