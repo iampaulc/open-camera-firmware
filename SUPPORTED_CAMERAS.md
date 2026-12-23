@@ -22,17 +22,6 @@
 **107 verified models** · 45 `CFW-FULL` · 62 `Read-Only` · 107 companion repos
 
 <details open>
-<summary><strong>Lumix — External Firmware Analysis (1 model — READ-ONLY companion research)</strong></summary>
-
-External extraction and analysis resources; these entries do not imply support in the main CLI.
-
-| Model | SoC / CPU | Firmware Image | Support Level | Verification | Companion Repo |
-| :--- | :--- | :--- | :---: | :--- | :--- |
-| **DMC-LX2** | MN103 AM33-2 | 3 MiB original system flash | READ-ONLY | Hardware-extracted system image; 4,648 Ghidra function entries; no verified reflash or integrated CLI | [lumix-lx2-firmware-tools](https://github.com/bradleyjnorman-glitch/lumix-lx2-firmware-tools) |
-
-</details>
-
-<details open>
 <summary><strong>Micro Four Thirds — M4/3 (9 models — <code>encMode=2</code> AES-128-CBC &amp; Raw 34-byte Framed)</strong></summary>
 
 | Model | SoC / CPU | Firmware Tested | Partitions | SDRAM VMA (auto) | Roundtrip SHA-256 | Companion Repo |
@@ -211,6 +200,17 @@ These Lumix compact/bridge models use plaintext OEM firmware images (e.g. Sanyo/
 
 </details>
 
+<details open>
+<summary><strong>Lumix — External Firmware Analysis (1 model — READ-ONLY companion research)</strong></summary>
+
+External extraction and analysis resources; these entries do not imply support in the main CLI.
+
+| Model | SoC / CPU | Firmware Image | Support Level | Verification | Companion Repo |
+| :--- | :--- | :--- | :---: | :--- | :--- |
+| **DMC-LX2** | MN103 AM33-2 | 3 MiB original system flash | READ-ONLY | Hardware-extracted system image; 4,648 Ghidra function entries; no verified reflash or integrated CLI | [lumix-lx2-firmware-tools](https://github.com/bradleyjnorman-glitch/lumix-lx2-firmware-tools) |
+
+</details>
+
 ---
 
 ## Leica
@@ -331,17 +331,6 @@ These Bayer-sensor Fujifilm bodies use a multi-section plaintext container with 
 **49 verified models** · 37 `CFW-FULL` · 12 `Read-Only` · 49 companion repos
 
 <details open>
-<summary><strong>Nikon COOLPIX — External Firmware Analysis (1 model — READ-ONLY companion research)</strong></summary>
-
-External static analysis resources; these entries do not imply support in the main CLI.
-
-| Model | SoC / CPU | Firmware Image | Support Level | Verification | Companion Repo |
-| :--- | :--- | :--- | :---: | :--- | :--- |
-| **COOLPIX P610** | — | Expanded v1.3 firmware image | READ-ONLY | External static analysis; 25,014 decompiled functions; no integrated CLI or released CFW | [nikon-coolpix-p610-firmware-tools](https://github.com/bradleyjnorman-glitch/nikon-coolpix-p610-firmware-tools) |
-
-</details>
-
-<details open>
 <summary><strong>Nikon DSLR &amp; COOLPIX A — XOR + <code>nkpack</code> Container (31 models — CFW-FULL)</strong></summary>
 
 All Nikon models below use the XOR-encrypted `nkpack` container format, with full `info` / `decrypt` / `unpack` / `repack` / `encrypt` support and **100% Bit-for-Bit** roundtrip verification.
@@ -416,6 +405,17 @@ These EXPEED 5/6/7 DSLR and Nikon Z models use the Gen 2 container (`0x20` heade
 | **Zfc** | EXPEED 6 (ARM) | Gen 2 (0x20 digest + XOR + `nkpack`) | `READ-ONLY` | CRC-16 Verified (Read-only — NO CFW) | [nikon-zfc-firmware-tools](https://github.com/ocf-archive/nikon-zfc-firmware-tools) |
 | **D6** | EXPEED 6 (ARM) | Gen 2 (0x20 digest + XOR + `nkpack`) | `READ-ONLY` | CRC-16 Verified (Read-only — NO CFW) | [nikon-d6-firmware-tools](https://github.com/ocf-archive/nikon-d6-firmware-tools) |
 | **Z7 II** | EXPEED 6 (ARM) | Gen 2 (0x20 digest + XOR + `nkpack`) | `READ-ONLY` | CRC-16 Verified (Read-only — NO CFW) | [nikon-z7ii-firmware-tools](https://github.com/ocf-archive/nikon-z7ii-firmware-tools) |
+
+</details>
+
+<details open>
+<summary><strong>Nikon COOLPIX — External Firmware Analysis (1 model — READ-ONLY companion research)</strong></summary>
+
+External static analysis resources; these entries do not imply support in the main CLI.
+
+| Model | SoC / CPU | Firmware Image | Support Level | Verification | Companion Repo |
+| :--- | :--- | :--- | :---: | :--- | :--- |
+| **COOLPIX P610** | — | Expanded v1.3 firmware image | READ-ONLY | External static analysis; 25,014 decompiled functions; no integrated CLI or released CFW | [nikon-coolpix-p610-firmware-tools](https://github.com/bradleyjnorman-glitch/nikon-coolpix-p610-firmware-tools) |
 
 </details>
 
