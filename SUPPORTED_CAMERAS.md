@@ -1,15 +1,15 @@
 <!-- AUTO-GENERATED FILE — DO NOT EDIT MANUALLY. -->
 <!-- Edit models.json and run: node scripts/generate-docs.mjs -->
 
-# Supported Cameras (223 Verified Models)
+# Supported Cameras (224 Verified Models)
 
-> **223 verified camera models** and **221 companion repositories** (with decrypted partitions/streams and Ghidra 12.2 C decompilations), generated automatically from [`models.json`](./models.json).
+> **224 verified camera models** and **222 companion repositories** (with decrypted partitions/streams and Ghidra 12.2 C decompilations), generated automatically from [`models.json`](./models.json).
 
-**Jump to Brand:** [Panasonic Lumix (106)](#panasonic-lumix) · [Leica (4)](#leica) · [Fujifilm (55)](#fujifilm) · [Nikon (49)](#nikon) · [Canon (9)](#canon) · [← Back to README](./README.md)
+**Jump to Brand:** [Panasonic Lumix (107)](#panasonic-lumix) · [Leica (4)](#leica) · [Fujifilm (55)](#fujifilm) · [Nikon (49)](#nikon) · [Canon (9)](#canon) · [← Back to README](./README.md)
 
 | Brand | Verified Models | CFW-FULL | Read-Only | Plaintext `LENGTH=` | Companion Repos |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| [**Panasonic Lumix**](#panasonic-lumix) | 106 | 45 | 61 | 0 | 106 |
+| [**Panasonic Lumix**](#panasonic-lumix) | 107 | 45 | 62 | 0 | 107 |
 | [**Leica**](#leica) | 4 | 3 | 1 | 0 | 4 |
 | [**Fujifilm**](#fujifilm) | 55 | 29 | 19 | 7 | 55 |
 | [**Nikon**](#nikon) | 49 | 37 | 12 | 0 | 49 |
@@ -19,7 +19,18 @@
 
 ## Panasonic Lumix
 
-**106 verified models** · 45 `CFW-FULL` · 61 `Read-Only` · 106 companion repos
+**107 verified models** · 45 `CFW-FULL` · 62 `Read-Only` · 107 companion repos
+
+<details open>
+<summary><strong>Lumix — External Firmware Analysis (1 model — READ-ONLY companion research)</strong></summary>
+
+External extraction and analysis resources; these entries do not imply support in the main CLI.
+
+| Model | SoC / CPU | Firmware Image | Support Level | Verification | Companion Repo |
+| :--- | :--- | :--- | :---: | :--- | :--- |
+| **DMC-LX2** | MN103 AM33-2 | 3 MiB original system flash | READ-ONLY | Hardware-extracted system image; 4,648 Ghidra function entries; no verified reflash or integrated CLI | [lumix-lx2-firmware-tools](https://github.com/bradleyjnorman-glitch/lumix-lx2-firmware-tools) |
+
+</details>
 
 <details open>
 <summary><strong>Micro Four Thirds — M4/3 (9 models — <code>encMode=2</code> AES-128-CBC &amp; Raw 34-byte Framed)</strong></summary>

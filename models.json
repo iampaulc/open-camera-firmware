@@ -2895,6 +2895,18 @@
       "verification": "External static analysis; 25,014 decompiled functions; no integrated CLI or released CFW",
       "repo": "nikon-coolpix-p610-firmware-tools",
       "repoOwner": "bradleyjnorman-glitch"
+    },
+    {
+      "id": "lumix-lx2",
+      "brand": "lumix",
+      "group": "companion-analysis",
+      "model": "DMC-LX2",
+      "soc": "MN103 AM33-2",
+      "container": "3 MiB original system flash",
+      "support": "READ-ONLY",
+      "verification": "Hardware-extracted system image; 4,648 Ghidra function entries; no verified reflash or integrated CLI",
+      "repo": "lumix-lx2-firmware-tools",
+      "repoOwner": "bradleyjnorman-glitch"
     }
   ]
 }

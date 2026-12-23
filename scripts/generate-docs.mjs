@@ -57,6 +57,15 @@ const BRAND_META = {
 const GROUPS = {
   lumix: [
     {
+      id: 'companion-analysis',
+      title: 'Lumix — External Firmware Analysis',
+      subtitle: 'READ-ONLY companion research',
+      intro: 'External extraction and analysis resources; these entries do not imply support in the main CLI.',
+      columns: ['Model', 'SoC / CPU', 'Firmware Image', 'Support Level', 'Verification', 'Companion Repo'],
+      align: [':---', ':---', ':---', ':---:', ':---', ':---'],
+      renderRow: (m, owner) => [formatModelName(m), m.soc, m.container, m.support, m.verification, formatRepo(m.repo, owner)],
+    },
+    {
       id: 'm43',
       title: 'Micro Four Thirds — M4/3',
       subtitle: '<code>encMode=2</code> AES-128-CBC &amp; Raw 34-byte Framed',
