@@ -111,6 +111,19 @@ const CASES = [
     mode: 'nikon-unpack-repack',
   },
   {
+    // Known-answer check: the N1 XOR is symmetric, so unpack/repack round-trips
+    // byte-exactly even with wrong table entries, and the bad N1_T3 entries fixed
+    // in 2026-12 also happened to leave every CRC-16 valid. Only plaintext module
+    // hashes catch table errors.
+    name: 'Nikon 1 (J1 v1.40, module KAT)',
+    file: 'brands/nikon/nikon-1-j1-firmware-tools/J1_0140.bin',
+    mode: 'nikon-unpack-repack',
+    moduleHashes: {
+      'ax75014004.bin': 'e4082c5a19cb052ac7a9d2ee7c35ac9a4a56a2778765a2ba29f4d14eebf878f5',
+      'bx75014000.bin': '678cae9265427fa5ee14df70a28becebf8487c53d20cb639a9a73ab1330a80c5',
+    },
+  },
+  {
     name: 'Nikon Gen 2 (D5600)',
     file: 'brands/nikon/nikon-d5600-firmware-tools/D5600_0120.bin',
     mode: 'nikon-gen2-roundtrip',
@@ -178,6 +191,12 @@ try {
         const unp = path.join(caseDir, 'unp');
         const re = path.join(caseDir, 're.bin');
         runCli(['unpack', abs, unp]);
+        for (const [name, want] of Object.entries(tc.moduleHashes || {})) {
+          const got = sha256(path.join(unp, name));
+          if (got !== want) {
+            throw new Error(`${name} SHA-256 mismatch: got=${got.slice(0, 12)} want=${want.slice(0, 12)}`);
+          }
+        }
         runCli(['repack', '--brand', 'nikon', unp, re]);
         const reHash = sha256(re);
         if (origHash !== reHash) {
